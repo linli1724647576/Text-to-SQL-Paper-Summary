@@ -260,9 +260,9 @@
           "relevant_papers": 0
         },
         "AIJ2026": {
-          "raw_candidates": 91,
+          "raw_candidates": 93,
           "official_accepted": 0,
-          "dblp": 91,
+          "dblp": 93,
           "arxiv": 0,
           "relevant_papers": 0
         },
@@ -883,9 +883,9 @@
           "relevant_papers": 3
         },
         "TKDE2026": {
-          "raw_candidates": 536,
+          "raw_candidates": 537,
           "official_accepted": 0,
-          "dblp": 536,
+          "dblp": 537,
           "arxiv": 0,
           "relevant_papers": 5
         },
@@ -932,9 +932,9 @@
           "relevant_papers": 1
         },
         "TOSEM2026": {
-          "raw_candidates": 670,
+          "raw_candidates": 675,
           "official_accepted": 0,
-          "dblp": 670,
+          "dblp": 675,
           "arxiv": 0,
           "relevant_papers": 1
         },
@@ -981,9 +981,9 @@
           "relevant_papers": 0
         },
         "TSE2026": {
-          "raw_candidates": 215,
+          "raw_candidates": 219,
           "official_accepted": 0,
-          "dblp": 215,
+          "dblp": 219,
           "arxiv": 0,
           "relevant_papers": 0
         },
@@ -1079,9 +1079,9 @@
           "relevant_papers": 1
         },
         "VLDBJ2026": {
-          "raw_candidates": 60,
+          "raw_candidates": 61,
           "official_accepted": 0,
-          "dblp": 60,
+          "dblp": 61,
           "arxiv": 0,
           "relevant_papers": 1
         },
@@ -1217,8 +1217,8 @@
       ]
     },
     "ccf_conference_rawdata_missing": [],
-    "fetch_failure_count": 1,
-    "fetch_warning_count": 6,
+    "fetch_failure_count": 2,
+    "fetch_warning_count": 7,
     "dblp_conference_failures": 0,
     "expected_dblp_conferences": 99,
     "dblp_conference_failure_ratio": 0.0,

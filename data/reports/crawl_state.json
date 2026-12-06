@@ -86,7 +86,7 @@
     },
     "dblp-conference:AAAI:2025": {
       "error": "https://dblp.org/db/conf/aaai/aaai2025.xml: not well-formed (invalid token): line 1, column 8",
-      "last_attempt_at": "2026-11-28T22:41:07Z",
+      "last_attempt_at": "2026-12-06T23:06:06Z",
       "last_success_at": "",
       "rawdata_path": "data/rawdata/2025/AAAI2025.json",
       "record_count": 3486,
@@ -184,7 +184,7 @@
     },
     "dblp-conference:ACL:2025": {
       "error": "https://dblp.org/db/conf/acl/acl2025.xml: not well-formed (invalid token): line 1, column 8",
-      "last_attempt_at": "2026-11-28T22:41:08Z",
+      "last_attempt_at": "2026-12-06T23:06:07Z",
       "last_success_at": "",
       "rawdata_path": "data/rawdata/2025/ACL2025.json",
       "record_count": 1603,
@@ -478,7 +478,7 @@
     },
     "dblp-conference:ICCV:2025": {
       "error": "https://dblp.org/db/conf/iccv/iccv2025.xml: not well-formed (invalid token): line 1, column 8",
-      "last_attempt_at": "2026-11-28T22:41:09Z",
+      "last_attempt_at": "2026-12-06T23:06:08Z",
       "last_success_at": "",
       "rawdata_path": "data/rawdata/2025/ICCV2025.json",
       "record_count": 2701,
@@ -814,7 +814,7 @@
     },
     "dblp-conference:IJCAI:2025": {
       "error": "https://dblp.org/db/conf/ijcai/ijcai2025.xml: not well-formed (invalid token): line 1, column 8",
-      "last_attempt_at": "2026-11-28T22:41:11Z",
+      "last_attempt_at": "2026-12-06T23:06:10Z",
       "last_success_at": "",
       "rawdata_path": "data/rawdata/2025/IJCAI2025.json",
       "record_count": 1279,
@@ -1150,7 +1150,7 @@
     },
     "dblp-conference:SIGIR:2025": {
       "error": "https://dblp.org/db/conf/sigir/sigir2025.xml: not well-formed (invalid token): line 1, column 8",
-      "last_attempt_at": "2026-11-28T22:41:13Z",
+      "last_attempt_at": "2026-12-06T23:06:12Z",
       "last_success_at": "",
       "rawdata_path": "data/rawdata/2025/SIGIR2025.json",
       "record_count": 540,
@@ -1234,11 +1234,11 @@
     },
     "dblp-conference:SIGMOD:2025": {
       "error": "https://dblp.org/db/conf/sigmod/sigmod2025.xml: not well-formed (invalid token): line 1, column 8",
-      "last_attempt_at": "2026-11-28T22:41:12Z",
+      "last_attempt_at": "2026-12-06T23:06:11Z",
       "last_success_at": "",
       "rawdata_path": "data/rawdata/2025/SIGMOD2025.json",
       "record_count": 133,
-      "sha256": "30f844bb5837d3454c39bb2007ef93029d7d87d22f6131613b8e34a9733736cf",
+      "sha256": "ab66c323a216667eabe4c7733aad6aa8574f80a08cf531bcabdb9890a8131a9a",
       "source": "dblp",
       "source_type": "dblp-conference",
       "status": "failed",
@@ -2116,8 +2116,8 @@
     },
     "official-accepted:ICML:2025": {
       "error": "",
-      "last_attempt_at": "2026-11-28T22:41:14Z",
-      "last_success_at": "2026-11-28T22:41:14Z",
+      "last_attempt_at": "2026-12-06T23:06:13Z",
+      "last_success_at": "2026-12-06T23:06:13Z",
       "rawdata_path": "data/rawdata/2025/ICML2025-accepted.json",
       "record_count": 3330,
       "sha256": "0ff55f69fd3bef829f124dae9ae25df42f9f7d5baa65379b3fd67132920a0dec",
@@ -2312,7 +2312,7 @@
     },
     "official-accepted:KDD:2025": {
       "error": "HTTP Error 404: Not Found",
-      "last_attempt_at": "2026-11-28T22:41:16Z",
+      "last_attempt_at": "2026-12-06T23:06:16Z",
       "last_success_at": "",
       "rawdata_path": "data/rawdata/2025/KDD2025-accepted.json",
       "record_count": 552,
@@ -2396,8 +2396,8 @@
     },
     "official-accepted:NEURIPS:2025": {
       "error": "",
-      "last_attempt_at": "2026-11-28T22:41:17Z",
-      "last_success_at": "2026-11-28T22:41:17Z",
+      "last_attempt_at": "2026-12-06T23:06:16Z",
+      "last_success_at": "2026-12-06T23:06:16Z",
       "rawdata_path": "data/rawdata/2025/NeurIPS2025-accepted.json",
       "record_count": 65,
       "sha256": "8d5f09f46804d6a5c27291d768ad1536ae27f0271d6b7cd1cd6a09eba34a68e6",
@@ -3192,60 +3192,8 @@
   },
   "version": 1,
   "year_rotation": {
-    "cursor": 5,
+    "cursor": 6,
     "history": [
-      {
-        "cursor": 0,
-        "failed": [],
-        "finalized_at": "2026-09-06T18:57:54Z",
-        "succeeded": [
-          "AAAI",
-          "NeurIPS",
-          "ACL",
-          "CVPR",
-          "ICML",
-          "IJCAI",
-          "SIGMOD",
-          "VLDB",
-          "ICDE",
-          "KDD",
-          "WWW",
-          "SIGIR",
-          "ICSE",
-          "FSE",
-          "ASE",
-          "ISSTA",
-          "AIJ",
-          "TKDE",
-          "VLDBJ",
-          "TSE",
-          "TOSEM"
-        ],
-        "venues": [
-          "AAAI",
-          "NeurIPS",
-          "ACL",
-          "CVPR",
-          "ICML",
-          "IJCAI",
-          "SIGMOD",
-          "VLDB",
-          "ICDE",
-          "KDD",
-          "WWW",
-          "SIGIR",
-          "ICSE",
-          "FSE",
-          "ASE",
-          "ISSTA",
-          "AIJ",
-          "TKDE",
-          "VLDBJ",
-          "TSE",
-          "TOSEM"
-        ],
-        "year": 2026
-      },
       {
         "cursor": 1,
         "failed": [
@@ -8038,14 +7986,70 @@
           "TOSEM"
         ],
         "year": 2024
+      },
+      {
+        "cursor": 6,
+        "failed": [
+          "AAAI",
+          "ACL",
+          "ICCV",
+          "IJCAI",
+          "KDD",
+          "SIGIR",
+          "SIGMOD"
+        ],
+        "finalized_at": "2026-12-06T23:07:04Z",
+        "succeeded": [
+          "NeurIPS",
+          "CVPR",
+          "ICML",
+          "VLDB",
+          "ICDE",
+          "WWW",
+          "ICSE",
+          "FSE",
+          "ASE",
+          "ISSTA",
+          "AIJ",
+          "TKDE",
+          "VLDBJ",
+          "TSE",
+          "TOSEM"
+        ],
+        "venues": [
+          "AAAI",
+          "NeurIPS",
+          "ACL",
+          "CVPR",
+          "ICCV",
+          "ICML",
+          "IJCAI",
+          "SIGMOD",
+          "VLDB",
+          "ICDE",
+          "KDD",
+          "WWW",
+          "SIGIR",
+          "ICSE",
+          "FSE",
+          "ASE",
+          "ISSTA",
+          "AIJ",
+          "TKDE",
+          "VLDBJ",
+          "TSE",
+          "TOSEM"
+        ],
+        "year": 2025
       }
     ],
-    "last_completed_at": "2026-12-05T22:58:35Z",
+    "last_completed_at": "2026-12-06T23:07:04Z",
     "last_selected": [
       "AAAI",
       "NeurIPS",
       "ACL",
       "CVPR",
+      "ICCV",
       "ICML",
       "IJCAI",
       "SIGMOD",
@@ -8064,6 +8068,6 @@
       "TSE",
       "TOSEM"
     ],
-    "last_selected_year": 2024
+    "last_selected_year": 2025
   }
 }

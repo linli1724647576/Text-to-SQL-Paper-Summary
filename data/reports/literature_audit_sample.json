@@ -275,7 +275,7 @@
       "notes": "missing doi"
     },
     {
-      "title": "Next-Generation Database Interfaces: A Survey of LLM-Based Text-to-SQL",
+      "title": "Natural Language Interfaces for Tabular Data Querying and Visualization: A Survey",
       "present_in_labeldata": true,
       "stratum": "readme_journal",
       "verdict": "true_positive_core",
@@ -283,38 +283,39 @@
       "venue": "TKDE",
       "normalized_venue": "TKDE",
       "category": "数据库领域",
-      "year": "2025",
+      "year": "2024",
       "venue_ok": true,
       "year_ok": true,
       "doi_or_url_ok": true,
       "external_sources": [
-        "10.1109/tkde.2025.3609486",
-        "https://doi.org/10.1109/TKDE.2025.3609486"
+        "10.1109/tkde.2024.3400824",
+        "https://doi.org/10.1109/tkde.2024.3400824",
+        "https://openalex.org/W4396886508"
       ],
       "notes": ""
     },
     {
-      "title": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?",
+      "title": "A Comprehensive Survey of Time Series Forecasting: Concepts, Challenges, and Future Directions",
       "present_in_labeldata": true,
       "stratum": "readme_journal",
-      "verdict": "true_positive_core",
-      "relevance_level_expected": "core",
+      "verdict": "true_positive_application",
+      "relevance_level_expected": "application",
       "venue": "TKDE",
       "normalized_venue": "TKDE",
       "category": "数据库领域",
-      "year": "2025",
+      "year": "2026",
       "venue_ok": true,
       "year_ok": true,
       "doi_or_url_ok": true,
       "external_sources": [
-        "10.1109/tkde.2025.3592032",
-        "https://doi.org/10.1109/tkde.2025.3592032",
-        "https://openalex.org/W4412623423"
+        "10.1109/tkde.2026.3736707",
+        "https://doi.org/10.1109/tkde.2026.3736707",
+        "https://openalex.org/W4409325933"
       ],
       "notes": ""
     },
     {
-      "title": "Distilled documentation for dialect-specific SQL generation",
+      "title": "A survey on deep learning approaches for text-to-SQL",
       "present_in_labeldata": true,
       "stratum": "readme_journal",
       "verdict": "true_positive_core",
@@ -322,34 +323,34 @@
       "venue": "VLDBJ",
       "normalized_venue": "VLDBJ",
       "category": "数据库领域",
-      "year": "2026",
+      "year": "2023",
       "venue_ok": true,
       "year_ok": true,
       "doi_or_url_ok": true,
       "external_sources": [
-        "10.1007/s00778-026-00993-5",
-        "https://doi.org/10.1007/s00778-026-00993-5",
-        "https://openalex.org/W7167202673"
+        "10.1007/s00778-022-00776-8",
+        "https://doi.org/10.1007/s00778-022-00776-8",
+        "https://openalex.org/W4317716303"
       ],
       "notes": ""
     },
     {
-      "title": "Requirements-Driven Automated Software Testing: A Systematic Review",
+      "title": "Pandora: Leveraging Code-Driven Knowledge Transfer for Unified Structured Knowledge Reasoning",
       "present_in_labeldata": true,
       "stratum": "readme_journal",
-      "verdict": "true_positive_application",
-      "relevance_level_expected": "application",
-      "venue": "TOSEM",
-      "normalized_venue": "TOSEM",
-      "category": "软件工程",
+      "verdict": "true_positive_core",
+      "relevance_level_expected": "core",
+      "venue": "TKDE",
+      "normalized_venue": "TKDE",
+      "category": "数据库领域",
       "year": "2026",
       "venue_ok": true,
       "year_ok": true,
       "doi_or_url_ok": true,
       "external_sources": [
-        "10.1145/3767739",
-        "https://doi.org/10.1145/3767739",
-        "https://openalex.org/W4414241772"
+        "10.1109/tkde.2026.3718049",
+        "https://doi.org/10.1109/tkde.2026.3718049",
+        "https://openalex.org/W7171624793"
       ],
       "notes": ""
     },
@@ -374,47 +375,47 @@
       "notes": ""
     },
     {
-      "title": "PRISMA: A Schema-Coordinated Multi-Agent Framework for Open-Domain Multi-Hop Question Answering",
+      "title": "A Survey of Text-to-SQL in the Era of LLMs: Where Are We, and Where Are We Going?",
       "present_in_labeldata": true,
       "stratum": "readme_journal",
-      "verdict": "true_positive_application",
-      "relevance_level_expected": "application",
+      "verdict": "true_positive_core",
+      "relevance_level_expected": "core",
       "venue": "TKDE",
       "normalized_venue": "TKDE",
-      "category": "数据库领域",
-      "year": "2026",
-      "venue_ok": true,
-      "year_ok": true,
-      "doi_or_url_ok": true,
-      "external_sources": [
-        "10.1109/tkde.2026.3752901",
-        "https://doi.org/10.1109/tkde.2026.3752901",
-        "https://openalex.org/W7225890267"
-      ],
-      "notes": ""
-    },
-    {
-      "title": "prompt4vis: prompting large language models with example mining for tabular data visualization",
-      "present_in_labeldata": true,
-      "stratum": "readme_journal",
-      "verdict": "true_positive_application",
-      "relevance_level_expected": "application",
-      "venue": "VLDBJ",
-      "normalized_venue": "VLDBJ",
       "category": "数据库领域",
       "year": "2025",
       "venue_ok": true,
       "year_ok": true,
       "doi_or_url_ok": true,
       "external_sources": [
-        "10.1007/s00778-025-00912-0",
-        "https://doi.org/10.1007/s00778-025-00912-0",
-        "https://openalex.org/W4410034792"
+        "10.1109/tkde.2025.3592032",
+        "https://doi.org/10.1109/tkde.2025.3592032",
+        "https://openalex.org/W4412623423"
       ],
       "notes": ""
     },
     {
-      "title": "A Survey on Deep Reinforcement Learning for Data Processing and Analytics",
+      "title": "Speech-to-SQL: toward speech-driven SQL query generation from natural language question",
+      "present_in_labeldata": true,
+      "stratum": "readme_journal",
+      "verdict": "true_positive_core",
+      "relevance_level_expected": "core",
+      "venue": "VLDBJ",
+      "normalized_venue": "VLDBJ",
+      "category": "数据库领域",
+      "year": "2024",
+      "venue_ok": true,
+      "year_ok": true,
+      "doi_or_url_ok": true,
+      "external_sources": [
+        "10.1007/s00778-024-00837-0",
+        "https://doi.org/10.1007/s00778-024-00837-0",
+        "https://openalex.org/W4391883497"
+      ],
+      "notes": ""
+    },
+    {
+      "title": "NALSpatial: A Natural Language Interface for Spatial Databases",
       "present_in_labeldata": true,
       "stratum": "readme_journal",
       "verdict": "true_positive_application",
@@ -422,34 +423,16 @@
       "venue": "TKDE",
       "normalized_venue": "TKDE",
       "category": "数据库领域",
-      "year": "2022",
+      "year": "2025",
       "venue_ok": true,
       "year_ok": true,
       "doi_or_url_ok": true,
       "external_sources": [
-        "10.1109/tkde.2022.3155196",
-        "https://doi.org/10.1109/tkde.2022.3155196",
-        "https://openalex.org/W3188362739"
+        "10.1109/tkde.2025.3525587",
+        "https://doi.org/10.1109/tkde.2025.3525587",
+        "https://openalex.org/W4406028351"
       ],
       "notes": ""
-    },
-    {
-      "title": "TCMIIES: A Browser-Based LLM-Powered Intelligent Information Extraction System for Academic Literature",
-      "present_in_labeldata": true,
-      "stratum": "arxiv",
-      "verdict": "true_positive_application",
-      "relevance_level_expected": "application",
-      "venue": "ArXiv",
-      "normalized_venue": "ArXiv",
-      "category": "ArXiv",
-      "year": "2026",
-      "venue_ok": true,
-      "year_ok": true,
-      "doi_or_url_ok": true,
-      "external_sources": [
-        "https://arxiv.org/abs/2605.07507v1"
-      ],
-      "notes": "missing doi"
     },
     {
       "title": "From Natural Language to SQL: Review of LLM-based Text-to-SQL Systems",
@@ -578,44 +561,22 @@
       "notes": "missing doi"
     },
     {
-      "title": "Uncovering the Impact of Chain-of-Thought Reasoning for Direct Preference Optimization: Lessons from Text-to-SQL",
+      "title": "Agent Bain vs. Agent McKinsey: A New Text-to-SQL Benchmark for the Business Domain",
       "present_in_labeldata": true,
-      "stratum": "supplemental",
+      "stratum": "arxiv",
       "verdict": "true_positive_core",
       "relevance_level_expected": "core",
-      "venue": "ACL",
-      "normalized_venue": "ACL",
-      "category": "AI 领域",
+      "venue": "ArXiv",
+      "normalized_venue": "ArXiv",
+      "category": "ArXiv",
       "year": "2025",
       "venue_ok": true,
       "year_ok": true,
       "doi_or_url_ok": true,
       "external_sources": [
-        "10.18653/v1/2025.acl-long.1031",
-        "https://aclanthology.org/2025.acl-long.1031/",
-        "https://openalex.org/W4412944850"
+        "https://arxiv.org/abs/2510.07309v4"
       ],
-      "notes": ""
-    },
-    {
-      "title": "Adaptive and Robust Translation from Natural Language to Multi-model Query Languages",
-      "present_in_labeldata": true,
-      "stratum": "supplemental",
-      "verdict": "true_positive_application",
-      "relevance_level_expected": "application",
-      "venue": "ACL",
-      "normalized_venue": "ACL",
-      "category": "AI 领域",
-      "year": "2025",
-      "venue_ok": true,
-      "year_ok": true,
-      "doi_or_url_ok": true,
-      "external_sources": [
-        "10.18653/v1/2025.acl-long.776",
-        "https://doi.org/10.18653/v1/2025.acl-long.776",
-        "https://openalex.org/W4412945216"
-      ],
-      "notes": ""
+      "notes": "missing doi"
     },
     {
       "title": "Confidence Estimation for Error Detection in Text-to-SQL Systems",
@@ -638,42 +599,62 @@
       "notes": ""
     },
     {
-      "title": "Empowering Molecule Discovery for Molecule-Caption Translation With Large Language Models: A ChatGPT Perspective",
+      "title": "prompt4vis: prompting large language models with example mining for tabular data visualization",
       "present_in_labeldata": true,
       "stratum": "supplemental",
       "verdict": "true_positive_application",
       "relevance_level_expected": "application",
-      "venue": "TKDE",
-      "normalized_venue": "TKDE",
+      "venue": "VLDBJ",
+      "normalized_venue": "VLDBJ",
       "category": "数据库领域",
+      "year": "2025",
+      "venue_ok": true,
+      "year_ok": true,
+      "doi_or_url_ok": true,
+      "external_sources": [
+        "10.1007/s00778-025-00912-0",
+        "https://doi.org/10.1007/s00778-025-00912-0",
+        "https://openalex.org/W4410034792"
+      ],
+      "notes": ""
+    },
+    {
+      "title": "Do Chase Your Tail! Missing Key Aspects Augmentation in Textual Vulnerability Descriptions of Long-Tail Software Through Feature Inference",
+      "present_in_labeldata": true,
+      "stratum": "supplemental",
+      "verdict": "true_positive_application",
+      "relevance_level_expected": "application",
+      "venue": "TSE",
+      "normalized_venue": "TSE",
+      "category": "软件工程",
       "year": "2024",
       "venue_ok": true,
       "year_ok": true,
       "doi_or_url_ok": true,
       "external_sources": [
-        "10.1109/tkde.2024.3393356",
-        "https://doi.org/10.1109/tkde.2024.3393356",
-        "https://openalex.org/W4396597709"
+        "10.1109/tse.2024.3523284",
+        "https://doi.org/10.1109/tse.2024.3523284",
+        "https://openalex.org/W4405846260"
       ],
       "notes": ""
     },
     {
-      "title": "InfTS-LLM: Aligning Streaming Time Series With LLMs for Beyond-Context Question Answering",
+      "title": "Graphix-T5: Mixing Pre-trained Transformers with Graph-Aware Layers for Text-to-SQL Parsing",
       "present_in_labeldata": true,
       "stratum": "supplemental",
-      "verdict": "true_positive_application",
-      "relevance_level_expected": "application",
-      "venue": "TKDE",
-      "normalized_venue": "TKDE",
-      "category": "数据库领域",
-      "year": "2026",
+      "verdict": "true_positive_core",
+      "relevance_level_expected": "core",
+      "venue": "AAAI",
+      "normalized_venue": "AAAI",
+      "category": "AI 领域",
+      "year": "2023",
       "venue_ok": true,
       "year_ok": true,
       "doi_or_url_ok": true,
       "external_sources": [
-        "10.1109/tkde.2026.3753132",
-        "https://doi.org/10.1109/tkde.2026.3753132",
-        "https://openalex.org/W7225867467"
+        "10.1609/aaai.v37i11.26536",
+        "https://doi.org/10.1609/aaai.v37i11.26536",
+        "https://openalex.org/W4382202695"
       ],
       "notes": ""
     },
@@ -738,22 +719,24 @@
       "notes": ""
     },
     {
-      "title": "X-SQL: Expert Schema Linking and Understanding of Text-to-SQL with Multi-LLMs",
+      "title": "RAQS-SQL: Schema and Value Ambiguity Resolution in Text-to-SQL",
       "present_in_labeldata": true,
-      "stratum": "fill",
+      "stratum": "supplemental",
       "verdict": "true_positive_core",
       "relevance_level_expected": "core",
-      "venue": "ArXiv",
-      "normalized_venue": "ArXiv",
-      "category": "ArXiv",
-      "year": "2025",
+      "venue": "TKDE",
+      "normalized_venue": "TKDE",
+      "category": "数据库领域",
+      "year": "2026",
       "venue_ok": true,
       "year_ok": true,
       "doi_or_url_ok": true,
       "external_sources": [
-        "https://arxiv.org/abs/2509.05899v1"
+        "10.1109/tkde.2026.3740539",
+        "https://doi.org/10.1109/tkde.2026.3740539",
+        "https://openalex.org/W7220420742"
       ],
-      "notes": "missing doi"
+      "notes": ""
     },
     {
       "title": "PExA: Parallel Exploration Agent for Complex Text-to-SQL",
@@ -770,6 +753,24 @@
       "doi_or_url_ok": true,
       "external_sources": [
         "https://arxiv.org/abs/2604.22934v1"
+      ],
+      "notes": "missing doi"
+    },
+    {
+      "title": "PET-SQL: A Prompt-Enhanced Two-Round Refinement of Text-to-SQL with Cross-consistency",
+      "present_in_labeldata": true,
+      "stratum": "fill",
+      "verdict": "true_positive_core",
+      "relevance_level_expected": "core",
+      "venue": "ArXiv",
+      "normalized_venue": "ArXiv",
+      "category": "ArXiv",
+      "year": "2024",
+      "venue_ok": true,
+      "year_ok": true,
+      "doi_or_url_ok": true,
+      "external_sources": [
+        "https://arxiv.org/abs/2403.09732v4"
       ],
       "notes": "missing doi"
     }

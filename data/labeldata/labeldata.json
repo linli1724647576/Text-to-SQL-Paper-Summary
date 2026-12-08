@@ -54,6 +54,38 @@
     ],
     "relevance_level": "core"
   },
+  "A Comprehensive Survey of Time Series Forecasting: Concepts, Challenges, and Future Directions": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W4409325933",
+    "author": "Mingyue Cheng and Zhiding Liu and Xiaoyu Tao and Qi Liu and Jintao Zhang and Tingyue Pan and Shilong Zhang and Panjing He and Xiaohan Zhang and Daoyu Wang and Jiahao Wang and Enhong Chen",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "A Comprehensive Survey of Time Series Forecasting: Concepts, Challenges, and Future Directions",
+    "year": "2026",
+    "abstract": "Time series forecasting (TSF) is a fundamental task in diverse decision-making scenarios, such as business intelligence, energy management, healthcare, and scientific discovery. Over the past decades, TSF has been extensively studied, with methods evolving from traditional statistical models to recent data-driven deep learning approaches. However, despite this rapid progress, the TSF literature still lacks a unified problem formulation and a systematic analysis of its core entities, data characteristics, and fundamental challenges. In particular, a systematic understanding is still needed regarding how existing TSF models address key issues such as data sparsity, long-term dependency, non-stationarity, missing observations, irregular sampling, and covariate utilization. This survey provides a comprehensive and structured overview of TSF from both problem and methodology perspectives. We first identify the key entities involved in TSF and analyze their essential characteristics, such as frequency, length, missing values, and distribution shifts. We then present a general problem formulation and summarize the major challenges that shape TSF research. Based on this foundation, we propose a taxonomy that organizes representative methods from the perspectives of preprocessing and forecasting, covering traditional statistical methods, machine learning models, deep neural architectures, and emerging data-driven paradigms such as foundation models and LLM-based forecasting. Furthermore, we discuss important research trends, including transfer learning, trustworthy forecasting, standardized evaluation, and other emerging directions. Finally, we outline promising future opportunities and deployment challenges that may further advance TSF in complex real-world scenarios.",
+    "keywords": "Series (stratigraphy), Computer science, Time series, Data science, Management science, Econometrics, Regional science, Geography, Engineering, Economics, Machine learning, Geology, Paleontology",
+    "url": "https://doi.org/10.1109/tkde.2026.3736707",
+    "doi": "10.1109/tkde.2026.3736707",
+    "venue": "TKDE",
+    "venue_track": "数据库领域",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "openalex_id": "https://openalex.org/W4409325933",
+    "labels": [
+      "Task Setting",
+      "Enterprise / BI Text-to-SQL",
+      "Prompting and ICL",
+      "Prompt Engineering",
+      "Benchmarks and Evaluation",
+      "Empirical Study",
+      "Survey"
+    ],
+    "pipeline_stages": [
+      "SQL Generation"
+    ],
+    "relevance_level": "application",
+    "quality_flags": [
+      "application_related"
+    ]
+  },
   "A Deep Dive into Deep Learning Approaches for Text-to-SQL Systems": {
     "type": "INPROCEEDINGS",
     "key": "conf/sigmod/Katsogiannis-Meimarakis21",
@@ -12714,6 +12746,47 @@
     ],
     "relevance_level": "core",
     "arxiv_id": "2509.07159"
+  },
+  "Pandora: Leveraging Code-Driven Knowledge Transfer for Unified Structured Knowledge Reasoning": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7171624793",
+    "author": "Yongrui Chen and Junhao He and Linbo Fu and Shenyu Zhang and Rihui Jin and Xinbang Dai and Jiaqi Li and Dehai Min and Nan Hu and Yuxin Zhang and Guilin Qi and Yi Huang and Tongtong Wu",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Pandora: Leveraging Code-Driven Knowledge Transfer for Unified Structured Knowledge Reasoning",
+    "year": "2026",
+    "abstract": "Unified Structured Knowledge Reasoning (USKR) aims to answer natural language questions by using structured sources such as tables, databases, and knowledge graphs in a unified way. Existing USKR methods rely on task-specific strategies or bespoke representations, which hinder their ability to dismantle barriers between different SKR tasks, thereby constraining their overall performance in cross-task scenarios. In this paper, we introducePandora, a novel USKR framework that addresses the limitations of existing methods by leveraging two key innovations. First, we propose a code-based unified knowledge representation usingPython’sPandasAPI, which aligns seamlessly with the pre-training of LLMs. This representation facilitates a cohesive approach to handling different structured knowledge sources. Building on this foundation, we employ knowledge transfer to bolster the unified reasoning process of LLMs by automatically building cross-task memory. By leveraging multi-stage code-driven reasoning and adaptively refining its outputs through execution feedback,Pandorademonstrates strong and unified reasoning capabilities across heterogeneous data sources. Extensive experiments on seven widely used benchmarks across Text-to-SQL, KGQA, and TableQA demonstrate thatPandoraoutperforms existing unified reasoning frameworks and competes effectively with task-specific methods.",
+    "keywords": "Computer science, Knowledge transfer, Knowledge-based systems, Knowledge representation and reasoning, Open Knowledge Base Connectivity, Knowledge management, Knowledge acquisition, Knowledge engineering, Artificial intelligence, Knowledge base, Case-based reasoning, Knowledge extraction, Model-based reasoning, Domain knowledge, Automated reasoning, Data modeling, Knowledge integration, Information retrieval, Key (lock), Data science",
+    "url": "https://doi.org/10.1109/tkde.2026.3718049",
+    "doi": "10.1109/tkde.2026.3718049",
+    "venue": "TKDE",
+    "venue_track": "数据库领域",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "openalex_id": "https://openalex.org/W7171624793",
+    "arxiv_id": "2508.17905",
+    "labels": [
+      "Task Setting",
+      "Single-turn Text-to-SQL",
+      "Pre-training and Fine-tuning",
+      "Pre-training",
+      "Supervised Fine-tuning",
+      "Prompting and ICL",
+      "Chain-of-Thought Reasoning",
+      "Grounding and Retrieval",
+      "Schema / Content Retrieval",
+      "Knowledge Graph / External Knowledge",
+      "Agentic Feedback and Repair",
+      "Tool Use and Execution Guidance"
+    ],
+    "pipeline_stages": [
+      "Grounding",
+      "Context Retrieval",
+      "Query Planning",
+      "Step-by-step Reasoning",
+      "SQL Generation",
+      "Verification & Repair",
+      "Execution Feedback"
+    ],
+    "relevance_level": "core"
   },
   "Panel on AI for Future Databases: A New Beginning or a Boulevard of Broken Dreams?": {
     "type": "INPROCEEDINGS",

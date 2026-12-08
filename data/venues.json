@@ -731,7 +731,7 @@
       "files": [
         {
           "path": "data/rawdata/2026/AIJ2026.json",
-          "sha256": "0ab3f4f65d159270626c0075017ea93878bb8c005d0f6020f506992f726b5478"
+          "sha256": "a9eafb879b5ea542c6e713efbd1cb3bd3f057053896c4ebbca26f0def12668a8"
         }
       ],
       "processing": {
@@ -4253,7 +4253,7 @@
       "files": [
         {
           "path": "data/rawdata/2026/TKDE2026.json",
-          "sha256": "bc972f1674f7ca13b25c8f85a0ed3180ad69a8083a1d6b212677868000b5ea16"
+          "sha256": "30770ba7f380405fa44324da6f3e5139d0a08c831d64c139c9fcbbb7488b3019"
         }
       ],
       "processing": {
@@ -4519,7 +4519,7 @@
       "files": [
         {
           "path": "data/rawdata/2026/TOSEM2026.json",
-          "sha256": "7b9a3ef0a936ec5523358897b8a36fc0fc460a0558d7193cc346744d78dd0718"
+          "sha256": "01111df7808c251489703bc2fc97960ab348f5795170b075c25bea8ca7dd6849"
         }
       ],
       "processing": {
@@ -4785,7 +4785,7 @@
       "files": [
         {
           "path": "data/rawdata/2026/TSE2026.json",
-          "sha256": "4213e28684492880245ef8d71f6bb2ac69a95136e2302b4b847b6d4e34977c70"
+          "sha256": "b879faecd265c43f957f3380c7f33131acc41e7946e79d5dcf7bb84f6ebad93f"
         }
       ],
       "processing": {
@@ -5317,7 +5317,7 @@
       "files": [
         {
           "path": "data/rawdata/2026/VLDBJ2026.json",
-          "sha256": "a382b897b6d36284c2725f0f1bad94c2d70a8271dee8608374250952feb41dda"
+          "sha256": "6e84eb7791d4ddfdee9f18fc845cc3fc53f2e572e1c3679d9a518fbbf47b9e1d"
         }
       ],
       "processing": {

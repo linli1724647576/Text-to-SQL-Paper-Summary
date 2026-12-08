@@ -1,4 +1,20 @@
 {
+  "Long-term trajectory prediction method based on diffusion attention model in sparse data": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7239783178",
+    "author": "Meng Xi and Neng Fan and Zhen Li and Yangyang Wu and Xiaodong Xu and Jianwei Yin and Jinshan Zhang",
+    "booktitle": "Artificial Intelligence",
+    "journal": "Artificial Intelligence",
+    "title": "Long-term trajectory prediction method based on diffusion attention model in sparse data",
+    "year": "2026",
+    "abstract": "",
+    "keywords": "Trajectory, Computer science, Artificial intelligence, Algorithm, Sparse approximation, Pattern recognition (psychology), Diffusion, Sparse matrix, Noisy data, Data mining, Mathematics, Machine learning",
+    "url": "https://doi.org/10.1016/j.artint.2026.104662",
+    "doi": "https://doi.org/10.1016/j.artint.2026.104662",
+    "venue": "AIJ2026",
+    "venue_track": "AI",
+    "openalex_id": "https://openalex.org/W7239783178"
+  },
   "On the algorithmic transformation of truth": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7240092543",
@@ -126,22 +142,6 @@
     "venue": "AIJ2026",
     "venue_track": "AI",
     "openalex_id": "https://openalex.org/W7225121553"
-  },
-  "Long-term Trajectory Prediction Method Based on Diffusion Attention Model in Sparse Data": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7239783178",
-    "author": "Meng Xi and Neng Fan and Zhen Li and Yangyang Wu and Xiaodong Xu and Jianwei Yin and Jinshan Zhang",
-    "booktitle": "Artificial Intelligence",
-    "journal": "Artificial Intelligence",
-    "title": "Long-term Trajectory Prediction Method Based on Diffusion Attention Model in Sparse Data",
-    "year": "2026",
-    "abstract": "",
-    "keywords": "Trajectory, Computer science, Artificial intelligence, Algorithm, Sparse approximation, Pattern recognition (psychology), Diffusion, Sparse matrix, Noisy data, Data mining, Mathematics, Machine learning",
-    "url": "https://doi.org/10.1016/j.artint.2026.104662",
-    "doi": "https://doi.org/10.1016/j.artint.2026.104662",
-    "venue": "AIJ2026",
-    "venue_track": "AI",
-    "openalex_id": "https://openalex.org/W7239783178"
   },
   "PASER: Patchified spectral representation learning for non-stationary and non-periodic user behavior sequence": {
     "type": "ARTICLE",
@@ -400,7 +400,7 @@
     "journal": "Artificial Intelligence",
     "title": "SiameseNet+: Classification of HDLSS data with tensor affinities",
     "year": "2026",
-    "abstract": "",
+    "abstract": "Building reliable classification models for high-dimensional, low-sample size (HDLSS) data is challenging due to the prevalence of the concentration effect and the risk of overfitting. These issues are especially pronounced when using conventional Siamese networks that primarily rely on pairwise affinities. To address these limitations, a novel framework named SiameseNet + is proposed for HDLSS classification. Specifically, this framework incorporates high-order tensor affinities, extending beyond traditional pairwise interactions, into a Siamese network architecture for capturing richer spatial interactions among HDLSS samples. By jointly modeling pairwise, ternary, and quaternary relations through tensor operations, the framework enables geometry-aware and stable representation learning while mitigating overfitting in HDLSS regimes. To ensure scalability, a computationally efficient mini-batch training strategy is adopted to reduce computational overhead while preserving sufficient multi-sample information coverage. Extensive experiments on twelve real-world HDLSS benchmarks and high-dimensional simulations demonstrate that the proposed SiameseNet + achieves competitive and robust performance compared with twelve representative baselines.",
     "keywords": "Affinities, Mathematics, Tensor (intrinsic definition), Artificial intelligence, Pure mathematics, Computer science, Algorithm, Tensor product, Pattern recognition (psychology), Combinatorics, Stability (learning theory), Algebra over a field",
     "url": "https://doi.org/10.1016/j.artint.2026.104623",
     "doi": "https://doi.org/10.1016/j.artint.2026.104623",
@@ -962,22 +962,6 @@
     "venue_track": "AI",
     "openalex_id": "https://openalex.org/W7155625204"
   },
-  "Auction design with ex post ROI constraints": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7155517644",
-    "author": "Hongtao Lv and Xiaohui Bei and Zhenzhe Zheng and Fan Wu",
-    "booktitle": "Artificial Intelligence",
-    "journal": "Artificial Intelligence",
-    "title": "Auction design with ex post ROI constraints",
-    "year": "2026",
-    "abstract": "",
-    "keywords": "Payment, Revenue equivalence, Incentive compatibility, Computer science, Mechanism design, Generalized second-price auction, Monotone polygon, Auction theory, Mathematical optimization, Vickrey–Clarke–Groves auction, Vickrey auction, Common value auction, Value (mathematics), Auction algorithm, Ex-ante, Combinatorial auction, Incentive, Focus (optics), Simple (philosophy), Logarithm, Contrast (vision), Monotonic function, Reverse auction, Investment (military), Operations research, Feature (linguistics)",
-    "url": "https://doi.org/10.1016/j.artint.2026.104543",
-    "doi": "https://doi.org/10.1016/j.artint.2026.104543",
-    "venue": "AIJ2026",
-    "venue_track": "AI",
-    "openalex_id": "https://openalex.org/W7155517644"
-  },
   "From monotonic graph neural networks to datalog and back: Expressive power and practical applications": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7155558803",
@@ -993,6 +977,22 @@
     "venue": "AIJ2026",
     "venue_track": "AI",
     "openalex_id": "https://openalex.org/W7155558803"
+  },
+  "Auction design with ex post ROI constraints": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7155517644",
+    "author": "Hongtao Lv and Xiaohui Bei and Zhenzhe Zheng and Fan Wu",
+    "booktitle": "Artificial Intelligence",
+    "journal": "Artificial Intelligence",
+    "title": "Auction design with ex post ROI constraints",
+    "year": "2026",
+    "abstract": "",
+    "keywords": "Payment, Revenue equivalence, Incentive compatibility, Computer science, Mechanism design, Generalized second-price auction, Monotone polygon, Auction theory, Mathematical optimization, Vickrey–Clarke–Groves auction, Vickrey auction, Common value auction, Value (mathematics), Auction algorithm, Ex-ante, Combinatorial auction, Incentive, Focus (optics), Simple (philosophy), Logarithm, Contrast (vision), Monotonic function, Reverse auction, Investment (military), Operations research, Feature (linguistics)",
+    "url": "https://doi.org/10.1016/j.artint.2026.104543",
+    "doi": "https://doi.org/10.1016/j.artint.2026.104543",
+    "venue": "AIJ2026",
+    "venue_track": "AI",
+    "openalex_id": "https://openalex.org/W7155517644"
   },
   "Learning gradient-based mixup with extrapolation toward flatter minima for domain generalization": {
     "type": "ARTICLE",

@@ -1,4 +1,20 @@
 {
+  "Interactive development and generation of stream processing pipelines for heterogeneous platforms": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7246652244",
+    "author": "Timo Räth and Kai-Uwe Sattler",
+    "booktitle": "The VLDB Journal",
+    "journal": "The VLDB Journal",
+    "title": "Interactive development and generation of stream processing pipelines for heterogeneous platforms",
+    "year": "2026",
+    "abstract": "Modern data processing applications are becoming increasingly heterogeneous and distributed over a multitude of execution environments and frameworks. This leads to significant challenges for non-expert users, such as data scientists, to create suitable processing pipelines, requiring a comprehensive understanding of a multitude of different domains. While existing pipeline development tools allow users to intuitively create compatible processing pipelines, they are limited in their capabilities for an efficient and diverse execution across heterogeneous platforms. Likewise, execution-oriented frameworks offer sophisticated runtime solutions, but lack accessible tools for a comprehensive pipeline development. This paper presents a visual and user-assisting workflow for an interactive generation of stream processing pipelines for heterogeneous platforms, designed to bridge the gap between intuitive pipeline development tools and advanced execution frameworks. The proposed workflow allows to intuitively compose suitable, high-level pipelines within a visual editor and subsequently generate performance-oriented pipeline configurations for the execution across heterogeneous environments. During this process, the system gathers and leverages detailed operator information from the development stage, such as execution statistics and cost models, to suggest efficient execution targets for each operator and interactively guide the user through the configuration of the resulting pipeline.",
+    "keywords": "Workflow, Pipeline (software), Computer science, Pipeline transport, Stream processing, Visualization, Distributed computing, Data processing, Software engineering, Bridge (graph theory), Data visualization, Operator (biology), Development (topology), Data exploration, Data stream mining, Symmetric multiprocessor system, Database, Process (computing), Systems engineering",
+    "url": "https://doi.org/10.1007/s00778-026-01019-w",
+    "doi": "https://doi.org/10.1007/s00778-026-01019-w",
+    "venue": "VLDBJ2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7246652244"
+  },
   "GNN-based path embeddings for efficient and exact subgraph matching over static graph": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7240260812",
@@ -666,7 +682,7 @@
   "MetaStore: A system for effectively analyzing deep learning meta-data at scale": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7160844770",
-    "author": "Linan Zheng and Huayi Zhang and Samuel R. Madden and Elke Rundensteiner and Lei Cao",
+    "author": "Linan Zheng and Huayi Zhang and Samuel R. Madden and Elke A. Rundensteiner and Lei Cao",
     "booktitle": "The VLDB Journal",
     "journal": "The VLDB Journal",
     "title": "MetaStore: A system for effectively analyzing deep learning meta-data at scale",
@@ -925,7 +941,7 @@
   "Revisiting data analysis with Pre-trained foundation models": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7122621386",
-    "author": "Chen Liang and Donghua Yang and Zheng Liang and Zhiyu Liang and Tianle Zhang and B. Xiao and Yuqing Yang and Wenqi Wang and Hongzhi Wang",
+    "author": "Chen Liang and Donghua Yang and Zheng Liang and Zhiyu Liang and Tianle Zhang and Boyu Xiao and Yuqing Yang and Wenqi Wang and Hongzhi Wang",
     "booktitle": "The VLDB Journal",
     "journal": "The VLDB Journal",
     "title": "Revisiting data analysis with Pre-trained foundation models",

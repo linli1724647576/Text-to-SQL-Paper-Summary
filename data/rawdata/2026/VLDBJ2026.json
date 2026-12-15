@@ -1,4 +1,20 @@
 {
+  "BOSS - An architecture for database kernel composition": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7250211726",
+    "author": "Hubert Mohr-Daurat and Malhar Rajpal and Xuan Sun and Holger Pirk",
+    "booktitle": "The VLDB Journal",
+    "journal": "The VLDB Journal",
+    "title": "BOSS - An architecture for database kernel composition",
+    "year": "2026",
+    "abstract": "Composable Database System Research has yielded components such as Apache Arrow for Storage, Meta’s Velox for processing and Apache Calcite for query planning. What is lacking, however, is a design for a general, efficient and easy-to-use architecture to connect them. We propose such an architecture. Our proposal is based on the ideas of partial query evaluation and a carefully designed, unified exchange format for query plans and data. We implement the architecture in a system called BOSS [9] that combines a query optimizer, Apache Arrow storage, the GPU-accelerated compute kernel ArrayFire and the CPU-oriented Velox kernel into a fully-featured relational Data Management System (DMS). We demonstrate that the architecture is general enough to incorporate practically any DMS component, easy-to-use and virtually overhead-free. Based on the architecture, BOSS achieves significant performance improvement over the CPU-only Velox kernel and even outperforms the highly-optimized GPU-only DMS HeavyDB for some queries.",
+    "keywords": "Computer science, View, Relational database, Kernel (algebra), Boss, Database, Architecture, Query optimization, SQL, Systems architecture, Database theory, Data mining, Theoretical computer science, Query language, Database index, Kernel method, Relational database management system, Distributed database, Data structure, Data modeling, Database design, Database tuning, Data exchange, Information retrieval, Sargable, Operating system, Data manipulation language, Programming language, Parallel database",
+    "url": "https://doi.org/10.1007/s00778-026-01018-x",
+    "doi": "https://doi.org/10.1007/s00778-026-01018-x",
+    "venue": "VLDBJ2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7250211726"
+  },
   "Interactive development and generation of stream processing pipelines for heterogeneous platforms": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7246652244",
@@ -743,6 +759,23 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7148740852"
   },
+  "Programmable Dataflows: Abstraction and Programming Model for Data Sharing": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7148694636",
+    "author": "Siyuan Xia and Chris Zhen Gan Zhu and Tapan Srivastava and Bridget Fahey and Raul Castro Fernandez",
+    "booktitle": "The VLDB Journal",
+    "journal": "The VLDB Journal",
+    "title": "Programmable Dataflows: Abstraction and Programming Model for Data Sharing",
+    "year": "2026",
+    "abstract": "Data sharing is central to various applications such as fraud detection, ad matching, and improving patient care. However, each solution to data sharing is bespoke and cost-intensive, hampering value generation. We identify the lack of abstractions to control data release as the culprit of the problem. For example, it is common to have constraints on whether to share data that depend on the result of sharing, and evaluating these constraints requires sharing in the first place, leading to a standstill. To help people build solutions to a wide variety of data sharing applications, we propose programmable dataflows, which consist of two components. The first component is an abstraction, the contract, which agents use to communicate the intent of a data sharing action and evaluate its consequences before the dataflow takes place. This helps agents control the release of their data. The second component is a contract programming model (CPM), which allows agents to program data sharing applications catered to each problem’s needs with the contract abstraction. We describe how to deploy those applications on a data escrow to ensure data remains protected from unintended data releases. Our evaluation shows 1) the contract abstraction permits representing a wide range of sharing problems, 2) CPM permits writing programs for complex data sharing problems and 3) quantitatively, our improvements to CPM make sharing programs run efficiently.",
+    "keywords": "Computer science, Bespoke, Data sharing, Dataflow, Component (thermodynamics), Abstraction, Variety (cybernetics), Distributed computing, Codebase, Disparate system, Data access, Escrow, Programming paradigm, Data structure, Software engineering, Data modeling, Programming language, Access control, Declarative programming, Computer security, Control (management), Data model (GIS), Data quality, Data type",
+    "url": "https://doi.org/10.1007/s00778-025-00961-5",
+    "doi": "https://doi.org/10.1007/s00778-025-00961-5",
+    "venue": "VLDBJ2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7148694636",
+    "arxiv_id": "2408.04092"
+  },
   "Efficient graph embedding at scale: optimizing CPU-GPU-SSD integration": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7148720765",
@@ -775,23 +808,6 @@
     "venue": "VLDBJ2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7155560874"
-  },
-  "Programmable Dataflows: Abstraction and Programming Model for Data Sharing": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7148694636",
-    "author": "Siyuan Xia and Chris Zhen Gan Zhu and Tapan Srivastava and Bridget Fahey and Raul Castro Fernandez",
-    "booktitle": "The VLDB Journal",
-    "journal": "The VLDB Journal",
-    "title": "Programmable Dataflows: Abstraction and Programming Model for Data Sharing",
-    "year": "2026",
-    "abstract": "Data sharing is central to various applications such as fraud detection, ad matching, and improving patient care. However, each solution to data sharing is bespoke and cost-intensive, hampering value generation. We identify the lack of abstractions to control data release as the culprit of the problem. For example, it is common to have constraints on whether to share data that depend on the result of sharing, and evaluating these constraints requires sharing in the first place, leading to a standstill. To help people build solutions to a wide variety of data sharing applications, we propose programmable dataflows, which consist of two components. The first component is an abstraction, the contract, which agents use to communicate the intent of a data sharing action and evaluate its consequences before the dataflow takes place. This helps agents control the release of their data. The second component is a contract programming model (CPM), which allows agents to program data sharing applications catered to each problem’s needs with the contract abstraction. We describe how to deploy those applications on a data escrow to ensure data remains protected from unintended data releases. Our evaluation shows 1) the contract abstraction permits representing a wide range of sharing problems, 2) CPM permits writing programs for complex data sharing problems and 3) quantitatively, our improvements to CPM make sharing programs run efficiently.",
-    "keywords": "Computer science, Bespoke, Data sharing, Dataflow, Component (thermodynamics), Abstraction, Variety (cybernetics), Distributed computing, Codebase, Disparate system, Data access, Escrow, Programming paradigm, Data structure, Software engineering, Data modeling, Programming language, Access control, Declarative programming, Computer security, Control (management), Data model (GIS), Data quality, Data type",
-    "url": "https://doi.org/10.1007/s00778-025-00961-5",
-    "doi": "https://doi.org/10.1007/s00778-025-00961-5",
-    "venue": "VLDBJ2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7148694636",
-    "arxiv_id": "2408.04092"
   },
   "DIST: Efficient k-Clique Listing via Induced Subgraph Trie": {
     "type": "ARTICLE",

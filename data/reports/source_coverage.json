@@ -1,6 +1,6 @@
 {
   "from_year": 2020,
-  "generated_at": "2026-12-14T06:57:38Z",
+  "generated_at": "2026-12-15T13:14:36Z",
   "records": [
     {
       "kind": "conference",
@@ -1977,7 +1977,7 @@
     {
       "kind": "journal",
       "notes": "",
-      "raw_candidate_count": 93,
+      "raw_candidate_count": 98,
       "rawdata_files": [
         "data/rawdata/2026/AIJ2026.json"
       ],
@@ -2089,7 +2089,7 @@
     {
       "kind": "journal",
       "notes": "",
-      "raw_candidate_count": 552,
+      "raw_candidate_count": 563,
       "rawdata_files": [
         "data/rawdata/2026/TKDE2026.json"
       ],
@@ -2201,7 +2201,7 @@
     {
       "kind": "journal",
       "notes": "",
-      "raw_candidate_count": 62,
+      "raw_candidate_count": 63,
       "rawdata_files": [
         "data/rawdata/2026/VLDBJ2026.json"
       ],
@@ -2313,7 +2313,7 @@
     {
       "kind": "journal",
       "notes": "",
-      "raw_candidate_count": 221,
+      "raw_candidate_count": 225,
       "rawdata_files": [
         "data/rawdata/2026/TSE2026.json"
       ],
@@ -2425,7 +2425,7 @@
     {
       "kind": "journal",
       "notes": "",
-      "raw_candidate_count": 684,
+      "raw_candidate_count": 691,
       "rawdata_files": [
         "data/rawdata/2026/TOSEM2026.json"
       ],

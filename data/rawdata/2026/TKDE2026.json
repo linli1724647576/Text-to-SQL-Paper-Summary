@@ -178,6 +178,23 @@
     "openalex_id": "https://openalex.org/W7214018318",
     "arxiv_id": "2609.24137"
   },
+  "A Universal Scheme for Dynamic Partitioned Shortest Path Index": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7214200097",
+    "author": "Mengxuan Zhang and Xinjie Zhou and Ruizhong Wu and Lei Li and Ziyi Liu and Goce Trajcevski and Xiaofang Zhou",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "A Universal Scheme for Dynamic Partitioned Shortest Path Index",
+    "year": "2026",
+    "abstract": "Shortest Path (SP) computation is a fundamental operation in many real-world applications such as navigation on road networks, link analysis on social networks, etc. These networks tend to be massive, and graph partitioning is commonly leveraged to scale up the SP algorithms. However, thePartitioned Shortest Path (PSP)index has never been systematically investigated. Moreover, few studies have explored its index maintenance in dynamic networks. In this paper, we review the existing PSP indexes and propose auniversal schemefor the dynamic PSP index to facilitate its design. Specifically, we first summarize the existingPre-Boundarystrategy and propose two novel strategies (No-BoundaryandPost-Boundary) to improve its index performance. Furthermore, we propose a novelstructure-basedPSP classification to facilitate the selection of partition methods and identify three key dimensions in the PSP index. Lastly, we propose auniversal schemecombining these three dimensions (SP algorithm,boundary strategy, andpartition method), and provide a set of systematic design guidelines to facilitate the analysis and design of the PSP index. Based on this scheme, we propose five new PSP indexes with a prominent query or update efficiency performance. Extensive experiments are conducted to evaluate different partition methods, assess the effectiveness of our proposed techniques, and measure the PSP index performance.",
+    "keywords": "Computer science, Scheme (mathematics), Shortest path problem, Algorithm, Constrained Shortest Path First, Path (computing), Algorithm design, K shortest path routing, Theoretical computer science, Robustness (evolution), Mathematics, Index (typography), Data compression, Discrete mathematics, Computational complexity theory, Approximation algorithm, Graph theory, Electronic mail",
+    "url": "https://doi.org/10.1109/tkde.2026.3734956",
+    "doi": "https://doi.org/10.1109/tkde.2026.3734956",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7214200097",
+    "arxiv_id": "2310.08213"
+  },
   "TEMPURA: Privacy-Preserving Federated Learning on Temporal Transaction Graphs": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7214148210",
@@ -274,22 +291,6 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7214191964"
-  },
-  "A Universal Scheme for Dynamic Partitioned Shortest Path Index": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7214200097",
-    "author": "Mengxuan Zhang and Xinjie Zhou and Ruizhong Wu and Lei Li and Ziyi Liu and Goce Trajcevski and Xiaofang Zhou",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "A Universal Scheme for Dynamic Partitioned Shortest Path Index",
-    "year": "2026",
-    "abstract": "Shortest Path (SP) computation is a fundamental operation in many real-world applications such as navigation on road networks, link analysis on social networks, etc. These networks tend to be massive, and graph partitioning is commonly leveraged to scale up the SP algorithms. However, thePartitioned Shortest Path (PSP)index has never been systematically investigated. Moreover, few studies have explored its index maintenance in dynamic networks. In this paper, we review the existing PSP indexes and propose auniversal schemefor the dynamic PSP index to facilitate its design. Specifically, we first summarize the existingPre-Boundarystrategy and propose two novel strategies (No-BoundaryandPost-Boundary) to improve its index performance. Furthermore, we propose a novelstructure-basedPSP classification to facilitate the selection of partition methods and identify three key dimensions in the PSP index. Lastly, we propose auniversal schemecombining these three dimensions (SP algorithm,boundary strategy, andpartition method), and provide a set of systematic design guidelines to facilitate the analysis and design of the PSP index. Based on this scheme, we propose five new PSP indexes with a prominent query or update efficiency performance. Extensive experiments are conducted to evaluate different partition methods, assess the effectiveness of our proposed techniques, and measure the PSP index performance.",
-    "keywords": "Computer science, Scheme (mathematics), Shortest path problem, Algorithm, Constrained Shortest Path First, Path (computing), Algorithm design, K shortest path routing, Theoretical computer science, Robustness (evolution), Mathematics, Index (typography), Data compression, Discrete mathematics, Computational complexity theory, Approximation algorithm, Graph theory, Electronic mail",
-    "url": "https://doi.org/10.1109/tkde.2026.3734956",
-    "doi": "https://doi.org/10.1109/tkde.2026.3734956",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7214200097"
   },
   "FedMMSR: Federated Multi-Modal Recommendation With Structural Guidance and Robust Integration": {
     "type": "ARTICLE",
@@ -550,23 +551,6 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7211997711"
   },
-  "FlexTSF: A Flexible Forecasting Model for Time Series With Variable Regularities": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7211964205",
-    "author": "Jingge Xiao and Yile Chen and Gao Cong and Wolfgang Nejdl and Simon Gottschalk",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "FlexTSF: A Flexible Forecasting Model for Time Series With Variable Regularities",
-    "year": "2026",
-    "abstract": "Generalizing across time series with irregular temporal structures poses a persistent challenge for universal time series forecasting models. Existing approaches often assume regular sampling or depend heavily on imputation, which limits their applicability in real-world scenarios where irregularities are prevalent due to diverse sensing devices and recording practices. To address this gap, we propose FlexTSF, a flexible and domain-adaptive forecasting model specifically designed for time series with variable temporal regularities. At its foundation lies the IVP Patcher, a continuous-time patching module leveraging Initial Value Problems (IVPs) to inherently handle uneven sampling intervals, variable sequence lengths, and missing values. Built upon a decoder-only Transformer architecture, FlexTSF integrates normalized timestamp inputs and domain-specific statistical descriptors through a specialized causal self-attention mechanism, enabling adaptability across domains. Extensive experiments on 16 datasets demonstrate FlexTSF’s effectiveness, significantly outperforming existing models in classic forecasting scenarios, zero-shot generalization, and low-resource fine-tuning conditions.",
-    "keywords": "Computer science, Time series, Series (stratigraphy), Variable (mathematics), Data modeling, Algorithm, Data mining, Artificial intelligence, Algorithm design, Mathematical optimization",
-    "url": "https://doi.org/10.1109/tkde.2026.3732095",
-    "doi": "https://doi.org/10.1109/tkde.2026.3732095",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7211964205",
-    "arxiv_id": "2410.23160"
-  },
   "Two-Dimensional Taxonomy for $n$-Ary Knowledge Representation Learning Methods": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W4417096105",
@@ -583,6 +567,23 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W4417096105",
     "arxiv_id": "2506.05626"
+  },
+  "FlexTSF: A Flexible Forecasting Model for Time Series With Variable Regularities": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7211964205",
+    "author": "Jingge Xiao and Yile Chen and Gao Cong and Wolfgang Nejdl and Simon Gottschalk",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "FlexTSF: A Flexible Forecasting Model for Time Series With Variable Regularities",
+    "year": "2026",
+    "abstract": "Generalizing across time series with irregular temporal structures poses a persistent challenge for universal time series forecasting models. Existing approaches often assume regular sampling or depend heavily on imputation, which limits their applicability in real-world scenarios where irregularities are prevalent due to diverse sensing devices and recording practices. To address this gap, we propose FlexTSF, a flexible and domain-adaptive forecasting model specifically designed for time series with variable temporal regularities. At its foundation lies the IVP Patcher, a continuous-time patching module leveraging Initial Value Problems (IVPs) to inherently handle uneven sampling intervals, variable sequence lengths, and missing values. Built upon a decoder-only Transformer architecture, FlexTSF integrates normalized timestamp inputs and domain-specific statistical descriptors through a specialized causal self-attention mechanism, enabling adaptability across domains. Extensive experiments on 16 datasets demonstrate FlexTSF’s effectiveness, significantly outperforming existing models in classic forecasting scenarios, zero-shot generalization, and low-resource fine-tuning conditions.",
+    "keywords": "Computer science, Time series, Series (stratigraphy), Variable (mathematics), Data modeling, Algorithm, Data mining, Artificial intelligence, Algorithm design, Mathematical optimization",
+    "url": "https://doi.org/10.1109/tkde.2026.3732095",
+    "doi": "https://doi.org/10.1109/tkde.2026.3732095",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7211964205",
+    "arxiv_id": "2410.23160"
   },
   "Data Poisoning Attacks and Defenses to Local Differential Privacy Protocols: A Survey": {
     "type": "ARTICLE",
@@ -617,6 +618,22 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7211943965"
   },
+  "Disk-Resident Vector Similarity Search: A Survey": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7211879738",
+    "author": "Yitong Song and Huiling Li and Zheng Wu and Lanjing Yi and Bojian Zhu and Xuanhe Zhou and Xin Sunny Huang and Jianliang Xu",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Disk-Resident Vector Similarity Search: A Survey",
+    "year": "2026",
+    "abstract": "Vector similarity search (VSS) has become ubiquitous in modern multimodal data retrieval systems, supporting a wide range of applications such as document retrieval, music recognition, image search, and code assistants. With the rapid growth of vector datasets and the prohibitive cost of main memory, VSS techniques are increasingly shifting from memory-resident to disk-resident settings. Unlike memory-resident designs, which keep both raw vectors and index structures entirely in memory, disk-resident VSS places raw vectors and fine-grained index structures on secondary storage while retaining only lightweight components in memory. Therefore, disk-resident VSS must explicitly account for data access costs (i.e., I/O) and block-level layouts, leading to index organizations and query execution strategies that are fundamentally different from those used in memory-resident systems. This survey provides the first systematic review of disk-resident VSS, a critical yet challenging task for modern large-scale data systems. We introduce a unified framework that categorizes existing techniques into IVF-based, graph-based, and tree-based paradigms, based on the primary index structure used for filtering. For each category, we further decompose the overall design into key technical components, including index construction, block-aware layouts, query execution strategies, and update mechanisms. Moreover, we summarize commonly used datasets to facilitate reproducible benchmarking, and identify open challenges and promising directions for future research.",
+    "keywords": "Computer science, Data mining, Key (lock), Information retrieval, Index (typography), Raw data, Nearest neighbor search, Similarity (geometry), Search engine indexing, Code (set theory), Task (project management), Range (aeronautics), Vector space model, Access method, Inverted index, Range query (database), Database index, Data structure, Data type, Data modeling, Identification (biology), Data access, Data retrieval, Database, Variety (cybernetics), Similarity measure, Search engine, Ranging",
+    "url": "https://doi.org/10.1109/tkde.2026.3731393",
+    "doi": "https://doi.org/10.1109/tkde.2026.3731393",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7211879738"
+  },
   "Joint Learning of Unsupervised Multi-View Feature and Instance Co-Selection With Cross-View Imputation": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7116056452",
@@ -649,22 +666,6 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7211870777"
-  },
-  "Disk-Resident Vector Similarity Search: A Survey": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7211879738",
-    "author": "Yitong Song and Huiling Li and Zheng Wu and Lanjing Yi and Bojian Zhu and Xuanhe Zhou and Xin Sunny Huang and Jianliang Xu",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "Disk-Resident Vector Similarity Search: A Survey",
-    "year": "2026",
-    "abstract": "Vector similarity search (VSS) has become ubiquitous in modern multimodal data retrieval systems, supporting a wide range of applications such as document retrieval, music recognition, image search, and code assistants. With the rapid growth of vector datasets and the prohibitive cost of main memory, VSS techniques are increasingly shifting from memory-resident to disk-resident settings. Unlike memory-resident designs, which keep both raw vectors and index structures entirely in memory, disk-resident VSS places raw vectors and fine-grained index structures on secondary storage while retaining only lightweight components in memory. Therefore, disk-resident VSS must explicitly account for data access costs (i.e., I/O) and block-level layouts, leading to index organizations and query execution strategies that are fundamentally different from those used in memory-resident systems. This survey provides the first systematic review of disk-resident VSS, a critical yet challenging task for modern large-scale data systems. We introduce a unified framework that categorizes existing techniques into IVF-based, graph-based, and tree-based paradigms, based on the primary index structure used for filtering. For each category, we further decompose the overall design into key technical components, including index construction, block-aware layouts, query execution strategies, and update mechanisms. Moreover, we summarize commonly used datasets to facilitate reproducible benchmarking, and identify open challenges and promising directions for future research.",
-    "keywords": "Computer science, Data mining, Key (lock), Information retrieval, Index (typography), Raw data, Nearest neighbor search, Similarity (geometry), Search engine indexing, Code (set theory), Task (project management), Range (aeronautics), Vector space model, Access method, Inverted index, Range query (database), Database index, Data structure, Data type, Data modeling, Identification (biology), Data access, Data retrieval, Database, Variety (cybernetics), Similarity measure, Search engine, Ranging",
-    "url": "https://doi.org/10.1109/tkde.2026.3731393",
-    "doi": "https://doi.org/10.1109/tkde.2026.3731393",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7211879738"
   },
   "Unified Table Understanding via Context-Aware Cell Embedding Learning": {
     "type": "ARTICLE",
@@ -891,6 +892,22 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7206206457"
   },
+  "A Trust-Aware Data Collection and Inference Framework for Sparse Mobile Crowdsensing": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7204935993",
+    "author": "Yuxin Liu and Ziyi He and Tingxuan Liang and Anfeng Liu and Zhetao Li and Qingyong Deng",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "A Trust-Aware Data Collection and Inference Framework for Sparse Mobile Crowdsensing",
+    "year": "2026",
+    "abstract": "Sparse Mobile Crowdsensing (SMCS) has emerged as a prominent data engineering paradigm for large-scale, trust-aware environmental data acquisition, enabling diverse data-driven cyber-physical applications. However, the sparsity of the collected sensing data and the presence of untrustworthy workers present key challenges for optimizing data collection and inference accuracy. In particular, malicious workers may submit falsified data, significantly compromising system reliability and the accuracy of data-driven inference. To address these challenges, we propose a Trustworthy Worker Recruitment framework based on Proximal Policy Optimization (PPO-TWR) for trust-aware data collection and inference. The framework evaluates the trustworthiness of workers and leverages high-trust contributions to enhance both data acquisition and inference accuracy in sparse sensing scenarios. The main contributions are threefold: 1) We develop a trust evaluation algorithm that incorporates behavioral scoring to quantitatively evaluate each worker’s reliability and contribution. 2) We design a multi-dimensional trust-aware data collection and inference strategy that jointly optimizes data coverage, inference accuracy, trust evaluation, and acquisition cost. 3) To improve the efficiency of PPO training, an action masking mechanism is introduced to mask invalid actions during training, thereby accelerating policy convergence. Extensive simulations demonstrate that the proposed framework significantly improves both data quality and inference accuracy while reducing the cost of data acquisition. Compared to baseline methods, our approach achieves a reduction of 22.23%–57.22% in collection cost and a 12.79%–56.45% improvement in inference accuracy, highlighting its effectiveness in trust-sensitive mobile crowdsensing scenarios.",
+    "keywords": "Computer science, Crowdsensing, Inference, Data collection, Mobile device, Artificial intelligence, Mobile computing, Data mining, Data modeling, Mobile telephony, Machine learning, Sparse matrix",
+    "url": "https://doi.org/10.1109/tkde.2026.3729743",
+    "doi": "https://doi.org/10.1109/tkde.2026.3729743",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7204935993"
+  },
   "PBC: Pattern-Based Compression for Semi-Structured Data": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7204868932",
@@ -938,22 +955,6 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7204907785"
-  },
-  "A Trust-Aware Data Collection and Inference Framework for Sparse Mobile Crowdsensing": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7204935993",
-    "author": "Yuxin Liu and Ziyi He and Tingxuan Liang and Anfeng Liu and Zhetao Li and Qingyong Deng",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "A Trust-Aware Data Collection and Inference Framework for Sparse Mobile Crowdsensing",
-    "year": "2026",
-    "abstract": "Sparse Mobile Crowdsensing (SMCS) has emerged as a prominent data engineering paradigm for large-scale, trust-aware environmental data acquisition, enabling diverse data-driven cyber-physical applications. However, the sparsity of the collected sensing data and the presence of untrustworthy workers present key challenges for optimizing data collection and inference accuracy. In particular, malicious workers may submit falsified data, significantly compromising system reliability and the accuracy of data-driven inference. To address these challenges, we propose a Trustworthy Worker Recruitment framework based on Proximal Policy Optimization (PPO-TWR) for trust-aware data collection and inference. The framework evaluates the trustworthiness of workers and leverages high-trust contributions to enhance both data acquisition and inference accuracy in sparse sensing scenarios. The main contributions are threefold: 1) We develop a trust evaluation algorithm that incorporates behavioral scoring to quantitatively evaluate each worker’s reliability and contribution. 2) We design a multi-dimensional trust-aware data collection and inference strategy that jointly optimizes data coverage, inference accuracy, trust evaluation, and acquisition cost. 3) To improve the efficiency of PPO training, an action masking mechanism is introduced to mask invalid actions during training, thereby accelerating policy convergence. Extensive simulations demonstrate that the proposed framework significantly improves both data quality and inference accuracy while reducing the cost of data acquisition. Compared to baseline methods, our approach achieves a reduction of 22.23%–57.22% in collection cost and a 12.79%–56.45% improvement in inference accuracy, highlighting its effectiveness in trust-sensitive mobile crowdsensing scenarios.",
-    "keywords": "Computer science, Crowdsensing, Inference, Data collection, Mobile device, Artificial intelligence, Mobile computing, Data mining, Data modeling, Mobile telephony, Machine learning, Sparse matrix",
-    "url": "https://doi.org/10.1109/tkde.2026.3729743",
-    "doi": "https://doi.org/10.1109/tkde.2026.3729743",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7204935993"
   },
   "Improving Generalization and Robustness in Offline Reinforcement Learning via Boundary-Aware Data Augmentation": {
     "type": "ARTICLE",
@@ -1794,23 +1795,6 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7171872313"
   },
-  "Investigating Mask-Aware Prototype Learning for Tabular Anomaly Detection": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W4415134462",
-    "author": "Ruiying Lu and Jinhan Liu and Chuan Du and Dandan Guo",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "Investigating Mask-Aware Prototype Learning for Tabular Anomaly Detection",
-    "year": "2026",
-    "abstract": "Tabular anomaly detection, which aims at identifying deviant samples, has been crucial in a variety of real-world applications, such as medical disease identification, financial fraud detection, intrusion monitoring, etc. Although recent deep learning-based methods have achieved competitive performance, these methods suffer from representation entanglement and the lack of global correlation modeling, which hinders anomaly detection performance. To tackle the problem, we incorporate mask modeling and prototype learning into tabular anomaly detection. The core idea involves designing learnable masks through disentangled representation learning in a projection space and extracting normal dependencies with explicit global prototypes. Specifically, the overall model involves two parts: (i) During encoding, we perform mask modeling in both the data space and projection space with orthogonal basis vectors for learning shared disentangled normal patterns; (ii) During decoding, we decode multiple masked representations in parallel for reconstruction and learn association prototypes to extract normal characteristic correlations. Our proposal derives from a distribution-matching perspective, where both projection space learning and association prototype learning are formulated as optimal transport problems, and the calibration distances are utilized to refine the anomaly scores. Quantitative and qualitative experiments on 20 tabular benchmarks demonstrate the effectiveness and interpretability of our model.",
-    "keywords": "Interpretability, Projection (relational algebra), Representation (politics), Computer science, Anomaly detection, Artificial intelligence, Anomaly (physics), Space (punctuation), Basis (linear algebra), Data mining, External Data Representation, Machine learning, Pattern recognition (psychology), Feature learning, Feature vector, Path (computing), Intrusion detection system, Deep learning, Association (psychology), Calibration, Feature (linguistics), Oblique projection, Visualization, Dimensionality reduction, Least-squares function approximation",
-    "url": "https://doi.org/10.1109/tkde.2026.3718023",
-    "doi": "https://doi.org/10.1109/tkde.2026.3718023",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W4415134462",
-    "arxiv_id": "2506.02757"
-  },
   "Pandora: Leveraging Code-Driven Knowledge Transfer for Unified Structured Knowledge Reasoning": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7171624793",
@@ -1828,6 +1812,23 @@
     "openalex_id": "https://openalex.org/W7171624793",
     "arxiv_id": "2508.17905"
   },
+  "Investigating Mask-Aware Prototype Learning for Tabular Anomaly Detection": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W4415134462",
+    "author": "Ruiying Lu and Jinhan Liu and Chuan Du and Dandan Guo",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Investigating Mask-Aware Prototype Learning for Tabular Anomaly Detection",
+    "year": "2026",
+    "abstract": "Tabular anomaly detection, which aims at identifying deviant samples, has been crucial in a variety of real-world applications, such as medical disease identification, financial fraud detection, intrusion monitoring, etc. Although recent deep learning-based methods have achieved competitive performance, these methods suffer from representation entanglement and the lack of global correlation modeling, which hinders anomaly detection performance. To tackle the problem, we incorporate mask modeling and prototype learning into tabular anomaly detection. The core idea involves designing learnable masks through disentangled representation learning in a projection space and extracting normal dependencies with explicit global prototypes. Specifically, the overall model involves two parts: (i) During encoding, we perform mask modeling in both the data space and projection space with orthogonal basis vectors for learning shared disentangled normal patterns; (ii) During decoding, we decode multiple masked representations in parallel for reconstruction and learn association prototypes to extract normal characteristic correlations. Our proposal derives from a distribution-matching perspective, where both projection space learning and association prototype learning are formulated as optimal transport problems, and the calibration distances are utilized to refine the anomaly scores. Quantitative and qualitative experiments on 20 tabular benchmarks demonstrate the effectiveness and interpretability of our model.",
+    "keywords": "Interpretability, Projection (relational algebra), Representation (politics), Computer science, Anomaly detection, Artificial intelligence, Anomaly (physics), Space (punctuation), Basis (linear algebra), Data mining, External Data Representation, Machine learning, Pattern recognition (psychology), Feature learning, Feature vector, Path (computing), Intrusion detection system, Deep learning, Association (psychology), Calibration, Feature (linguistics), Oblique projection, Visualization, Dimensionality reduction, Least-squares function approximation",
+    "url": "https://doi.org/10.1109/tkde.2026.3718023",
+    "doi": "https://doi.org/10.1109/tkde.2026.3718023",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W4415134462",
+    "arxiv_id": "2506.02757"
+  },
   "BPO: Backdoor Purification via Overwriting": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7171681239",
@@ -1843,22 +1844,6 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7171681239"
-  },
-  "Privacy Budgeting for Spatio-Temporal Trajectories": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7171713231",
-    "author": "Suirui Zhu and Chao Sun and Xin Yuan and Conggai Li and Wei Ni and Wenjie Zhang",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "Privacy Budgeting for Spatio-Temporal Trajectories",
-    "year": "2026",
-    "abstract": "Beneath the surface of location logs lies a wealth of unique behavioral patterns that can betray individual identities, even after conventional anonymization. Despite advances in privacy-preserving techniques, existing solutions fall short by overlooking the quantitative correlations across space and time that define real-world trajectories. Employing the framework of differential privacy (DP), this paper establishes analytically that privacy risks are not isolated, and the exposure at any point in a trajectory is shaped by where it came from and when it occurred. Moreover, this paper reveals the importance of adequate distribution of the privacy budget along a spatio-temporal trajectory. Specifically, with the analytical expression established, we formulate the privacy budget allocation as a non-trivial, non-convex, constrained optimization problem, which aims to maximize the utility under the constraint of a privacy budget. We solve the problem judiciously using successive convex approximation (SCA), which not only preserves data utility but also strengthens privacy guarantees by aligning protection levels with the actual sensitivity of different trajectory segments. Experiments demonstrate that our method achieves superior resilience against both traditional and deep learning-based linkage attacks, outperforming existing state-of-the-art solutions.",
-    "keywords": "Computer science, Differential privacy, Trajectory, Constraint (computer-aided design), Budget constraint, Point (geometry), Resilience (materials science), Information privacy, Sensitivity (control systems), Privacy protection, Privacy software, Information sensitivity, Linkage (software), Constrained optimization problem, Probability distribution, Optimization problem, Computer security, Relation (database), Convex optimization, Regular polygon, Constrained optimization, Mathematical optimization, Operations research, Point estimation, Expression (computer science), Space (punctuation), Distribution (mathematics), Scheme (mathematics), Expected utility hypothesis, Privacy by Design",
-    "url": "https://doi.org/10.1109/tkde.2026.3718033",
-    "doi": "https://doi.org/10.1109/tkde.2026.3718033",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7171713231"
   },
   "Enhancing Graph Neural Network Explainers Using a Distribution Shift Consistency-Guided Generator": {
     "type": "ARTICLE",
@@ -1891,6 +1876,22 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7171703551"
+  },
+  "Privacy Budgeting for Spatio-Temporal Trajectories": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7171713231",
+    "author": "Suirui Zhu and Chao Sun and Xin Yuan and Conggai Li and Wei Ni and Wenjie Zhang",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Privacy Budgeting for Spatio-Temporal Trajectories",
+    "year": "2026",
+    "abstract": "Beneath the surface of location logs lies a wealth of unique behavioral patterns that can betray individual identities, even after conventional anonymization. Despite advances in privacy-preserving techniques, existing solutions fall short by overlooking the quantitative correlations across space and time that define real-world trajectories. Employing the framework of differential privacy (DP), this paper establishes analytically that privacy risks are not isolated, and the exposure at any point in a trajectory is shaped by where it came from and when it occurred. Moreover, this paper reveals the importance of adequate distribution of the privacy budget along a spatio-temporal trajectory. Specifically, with the analytical expression established, we formulate the privacy budget allocation as a non-trivial, non-convex, constrained optimization problem, which aims to maximize the utility under the constraint of a privacy budget. We solve the problem judiciously using successive convex approximation (SCA), which not only preserves data utility but also strengthens privacy guarantees by aligning protection levels with the actual sensitivity of different trajectory segments. Experiments demonstrate that our method achieves superior resilience against both traditional and deep learning-based linkage attacks, outperforming existing state-of-the-art solutions.",
+    "keywords": "Computer science, Differential privacy, Trajectory, Constraint (computer-aided design), Budget constraint, Point (geometry), Resilience (materials science), Information privacy, Sensitivity (control systems), Privacy protection, Privacy software, Information sensitivity, Linkage (software), Constrained optimization problem, Probability distribution, Optimization problem, Computer security, Relation (database), Convex optimization, Regular polygon, Constrained optimization, Mathematical optimization, Operations research, Point estimation, Expression (computer science), Space (punctuation), Distribution (mathematics), Scheme (mathematics), Expected utility hypothesis, Privacy by Design",
+    "url": "https://doi.org/10.1109/tkde.2026.3718033",
+    "doi": "https://doi.org/10.1109/tkde.2026.3718033",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7171713231"
   },
   "LFAMLedger: Account Migration Across Blockchain Shards Using a Lock-Free Mechanism": {
     "type": "ARTICLE",
@@ -2929,6 +2930,22 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7164184796"
   },
+  "A Low-Rank Perspective on Similarity Matrix Completion": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7164155297",
+    "author": "Changyi Ma and Runsheng Yu and Xiao Chen and Youzhi Zhang and Zhen Lei",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "A Low-Rank Perspective on Similarity Matrix Completion",
+    "year": "2026",
+    "abstract": "In real-world information retrieval scenarios, addressing data incompleteness is crucial for providing accurate similarity scores and ensuring reliable results for downstream tasks. Previous Similarity Matrix Completion (SMC) methods aim to estimate a similarity matrix that exhibits positive semi-definiteness (PSD) from an inaccurate one. However, these methods are inadequate in cases where the initial similarity matrix$S^{0}$exhibits PSD. In this paper, we propose a novel SMC framework that simultaneously explores the symmetric, positive semi-definiteness (PSD), and low-rank properties to provide an accurate and efficient solution for similarity search tasks. Specifically, we exploit the low-rank property and introduce an efficient specialized Cholesky factorization (CF) technique into the conventional SMC framework, which is implemented via a regularizer. It improves computational efficiency by learning a smaller factorized matrix instead of the entire similarity matrix. Moreover, to enhance the optimality guarantees of SMC, we introduce a novel lower-rank matrix property and design two corresponding regularizers. Building upon these meticulous designs, our novel SMC framework, for the first time, ensures both efficiency and accuracy with theoretical guarantees. Consequently, we propose two novel algorithms, i.e., SMCFN/SMCRN, to implement the SMC framework. Theoretical analysis verifies the effectiveness and fast convergence speed of SMCFN/SMCRN. Extensive experiments on five real-world datasets validate our theoretical analysis: SMCFN/SMCRN achieves up to 42% lower RMSE (e.g., 0.34 vs. 0.59 on ImageNet) and 15% higher Recall than state-of-the-art baselines, while being the most efficient among all baseline methods.",
+    "keywords": "Computer science, Perspective (graphical), Artificial intelligence, Matrix algebra, Similarity (geometry), Matrix decomposition, Matrix (chemical analysis), Pattern recognition (psychology), Matrix completion, Algorithm, Data mining, Algorithm design, Theoretical computer science, Data modeling, Similitude, Electronic mail, Matrix similarity",
+    "url": "https://doi.org/10.1109/tkde.2026.3702548",
+    "doi": "https://doi.org/10.1109/tkde.2026.3702548",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7164155297"
+  },
   "Caf4AVC: LLM-Enhanced Collaborative Framework for Attribute Value Canonicalization in Open KBs": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7164136921",
@@ -2960,22 +2977,6 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7164146869"
-  },
-  "A Low-Rank Perspective on Similarity Matrix Completion": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7164155297",
-    "author": "Changyi Ma and Runsheng Yu and Xiao Chen and Youzhi Zhang and Zhen Lei",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "A Low-Rank Perspective on Similarity Matrix Completion",
-    "year": "2026",
-    "abstract": "In real-world information retrieval scenarios, addressing data incompleteness is crucial for providing accurate similarity scores and ensuring reliable results for downstream tasks. Previous Similarity Matrix Completion (SMC) methods aim to estimate a similarity matrix that exhibits positive semi-definiteness (PSD) from an inaccurate one. However, these methods are inadequate in cases where the initial similarity matrix$S^{0}$exhibits PSD. In this paper, we propose a novel SMC framework that simultaneously explores the symmetric, positive semi-definiteness (PSD), and low-rank properties to provide an accurate and efficient solution for similarity search tasks. Specifically, we exploit the low-rank property and introduce an efficient specialized Cholesky factorization (CF) technique into the conventional SMC framework, which is implemented via a regularizer. It improves computational efficiency by learning a smaller factorized matrix instead of the entire similarity matrix. Moreover, to enhance the optimality guarantees of SMC, we introduce a novel lower-rank matrix property and design two corresponding regularizers. Building upon these meticulous designs, our novel SMC framework, for the first time, ensures both efficiency and accuracy with theoretical guarantees. Consequently, we propose two novel algorithms, i.e., SMCFN/SMCRN, to implement the SMC framework. Theoretical analysis verifies the effectiveness and fast convergence speed of SMCFN/SMCRN. Extensive experiments on five real-world datasets validate our theoretical analysis: SMCFN/SMCRN achieves up to 42% lower RMSE (e.g., 0.34 vs. 0.59 on ImageNet) and 15% higher Recall than state-of-the-art baselines, while being the most efficient among all baseline methods.",
-    "keywords": "Computer science, Perspective (graphical), Artificial intelligence, Matrix algebra, Similarity (geometry), Matrix decomposition, Matrix (chemical analysis), Pattern recognition (psychology), Matrix completion, Algorithm, Data mining, Algorithm design, Theoretical computer science, Data modeling, Similitude, Electronic mail, Matrix similarity",
-    "url": "https://doi.org/10.1109/tkde.2026.3702548",
-    "doi": "https://doi.org/10.1109/tkde.2026.3702548",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7164155297"
   },
   "Efficient Maximal Directed Plex Enumeration With Worst-Case Time Guarantee": {
     "type": "ARTICLE",
@@ -4043,6 +4044,22 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7160303905"
   },
+  "ESA: Privacy-Preserving Data Sharing Framework With Efficient Fuzzy Search and Access Control": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7160263995",
+    "author": "Pengcheng Sun and Lan Zhang and Xinming Wang and CP Tang and Yihan Wang and Zhonghao Hu and Yunhao Wang and Hui Jin",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "ESA: Privacy-Preserving Data Sharing Framework With Efficient Fuzzy Search and Access Control",
+    "year": "2026",
+    "abstract": "Cloud-assisted data sharing offers substantial convenience to resource-constrained users, enabling them to outsource data to public clouds and permit authorized users to perform retrievals. However, ensuring data privacy remains a significant challenge. Attribute-Based Keyword Search (ABKS) facilitates authorized searches over encrypted data, yet most existing ABKS schemes are primarily tailored for exact searches. They lack effective support for fuzzy search, which severely limits the practicality and efficiency. In this paper, we propose ESA, a novel privacy-preserving framework supporting multi-keyword fuzzy search with arbitrary Boolean semantics and fine-grained access control in data sharing. ESA introduces the Prime Filter, a novel data structure, along with a divide-and-conquer access control mechanism to achieve secure, efficient, and accurate fuzzy search. To enable authorized multi-keyword fuzzy search, the Prime Filter is designed as a unified primitive for both indexing and querying. It seamlessly integrates fuzzy search and access-policy enforcement by leveraging the indivisibility of prime numbers. To ensure reliable access control during both the search and decryption phases, ESA proposes a divide-and-conquer mechanism that leverages blockchain to coordinate the off-chain and on-chain indexes. Finally, we extend ESA from the perspective of non-repudiation. Formal security analysis demonstrates that ESA is secure under the known background model. Extensive evaluations confirm ESA’s advantages, demonstrating search speeds up to 2–$86\\times$faster than state-of-the-art methods, with precision exceeding 95%.",
+    "keywords": "Computer science, Access control, Fuzzy logic, Data mining, Data sharing, Data access, Fuzzy control system, Data modeling, Control (management), Fuzzy set, Distributed computing, Distributed database, Algorithm design, Computer network, Key (lock), Information sharing",
+    "url": "https://doi.org/10.1109/tkde.2026.3682764",
+    "doi": "https://doi.org/10.1109/tkde.2026.3682764",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7160263995"
+  },
   "Approximating Optimal Soft Repairs for Denial Constraints": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7160052353",
@@ -4091,22 +4108,6 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7160179220"
   },
-  "ESA: Privacy-Preserving Data Sharing Framework With Efficient Fuzzy Search and Access Control": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7160263995",
-    "author": "Pengcheng Sun and Lan Zhang and Xinming Wang and CP Tang and Yihan Wang and Zhonghao Hu and Yunhao Wang and Hui Jin",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "ESA: Privacy-Preserving Data Sharing Framework With Efficient Fuzzy Search and Access Control",
-    "year": "2026",
-    "abstract": "Cloud-assisted data sharing offers substantial convenience to resource-constrained users, enabling them to outsource data to public clouds and permit authorized users to perform retrievals. However, ensuring data privacy remains a significant challenge. Attribute-Based Keyword Search (ABKS) facilitates authorized searches over encrypted data, yet most existing ABKS schemes are primarily tailored for exact searches. They lack effective support for fuzzy search, which severely limits the practicality and efficiency. In this paper, we propose ESA, a novel privacy-preserving framework supporting multi-keyword fuzzy search with arbitrary Boolean semantics and fine-grained access control in data sharing. ESA introduces the Prime Filter, a novel data structure, along with a divide-and-conquer access control mechanism to achieve secure, efficient, and accurate fuzzy search. To enable authorized multi-keyword fuzzy search, the Prime Filter is designed as a unified primitive for both indexing and querying. It seamlessly integrates fuzzy search and access-policy enforcement by leveraging the indivisibility of prime numbers. To ensure reliable access control during both the search and decryption phases, ESA proposes a divide-and-conquer mechanism that leverages blockchain to coordinate the off-chain and on-chain indexes. Finally, we extend ESA from the perspective of non-repudiation. Formal security analysis demonstrates that ESA is secure under the known background model. Extensive evaluations confirm ESA’s advantages, demonstrating search speeds up to 2–$86\\times$faster than state-of-the-art methods, with precision exceeding 95%.",
-    "keywords": "Computer science, Access control, Fuzzy logic, Data mining, Data sharing, Data access, Fuzzy control system, Data modeling, Control (management), Fuzzy set, Distributed computing, Distributed database, Algorithm design, Computer network, Key (lock), Information sharing",
-    "url": "https://doi.org/10.1109/tkde.2026.3682764",
-    "doi": "https://doi.org/10.1109/tkde.2026.3682764",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7160263995"
-  },
   "MolReFlect: Toward In-Context Fine-Grained Alignments Between Molecules and Texts": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W4404985725",
@@ -4123,6 +4124,22 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W4404985725",
     "arxiv_id": "2411.14721"
+  },
+  "Multi-Label Feature Selection Under Coverage Imbalance and Feature Redundancy": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7160184428",
+    "author": "Luhan Liu and Xinyi He and Hanlin Pan and Yonghao Li and Wanfu Gao and Jie Wen and Weiping Ding",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Multi-Label Feature Selection Under Coverage Imbalance and Feature Redundancy",
+    "year": "2026",
+    "abstract": "",
+    "keywords": "Computer science, Feature selection, Redundancy (engineering), Artificial intelligence, Pattern recognition (psychology), Feature (linguistics), Feature extraction, Data mining, Selection (genetic algorithm), Feature tracking, Algorithm design, Algorithm, Minimum redundancy feature selection, Data redundancy",
+    "url": "https://doi.org/10.1109/tkde.2026.3689192",
+    "doi": "https://doi.org/10.1109/tkde.2026.3689192",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7160184428"
   },
   "MORTIS: Towards Multi-Modal and Multi-Scale Federated Knowledge Graph Completion": {
     "type": "ARTICLE",
@@ -4155,22 +4172,6 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7160178997"
-  },
-  "Multi-Label Feature Selection Under Coverage Imbalance and Feature Redundancy": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7160184428",
-    "author": "Luhan Liu and Xinyi He and Hanlin Pan and Yonghao Li and Wanfu Gao and Jie Wen and Weiping Ding",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "Multi-Label Feature Selection Under Coverage Imbalance and Feature Redundancy",
-    "year": "2026",
-    "abstract": "",
-    "keywords": "Computer science, Feature selection, Redundancy (engineering), Artificial intelligence, Pattern recognition (psychology), Feature (linguistics), Feature extraction, Data mining, Selection (genetic algorithm), Feature tracking, Algorithm design, Algorithm, Minimum redundancy feature selection, Data redundancy",
-    "url": "https://doi.org/10.1109/tkde.2026.3689192",
-    "doi": "https://doi.org/10.1109/tkde.2026.3689192",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7160184428"
   },
   "Controllable Exploration-Exploitation in User-Item Interactions Toward Long-Term Recommendation Gains: A Pane-Aware Graph Transformer Architecture": {
     "type": "ARTICLE",
@@ -4285,38 +4286,6 @@
     "openalex_id": "https://openalex.org/W4405095369",
     "arxiv_id": "2412.04272"
   },
-  "MTRM: Multi-Granularity Trend-Aware Retrieval and Modeling for Temporal Knowledge Graph Extrapolation": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7154605820",
-    "author": "Renning Pang and Tian Lan and L Liu and Jiguo Yu and Wei Chen and Xiaosong Zhang",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "MTRM: Multi-Granularity Trend-Aware Retrieval and Modeling for Temporal Knowledge Graph Extrapolation",
-    "year": "2026",
-    "abstract": "Temporal knowledge graph (TKG) extrapolation aims to predict future, previously unseen events based on historical facts. However, most existing temporal knowledge graph extrapolation methods either focus on global cyclic regularities or on local adjacent transitions. These methods overlook the multi-granularity nature of temporal signals and often rely on heuristic fusion schemes that are sensitive to noise. To address these limitations, we propose MTRM, a Multi-granularity Trend Retrieval and Modeling framework for TKG extrapolation. Specifically, we first apply semantic clustering to retrieve a compact set of long-term trend clusters from sequences of historical subgraphs, capturing enduring interaction patterns. Then, we introduce a trend-aware attention-enhancing evolution module with an auxiliary contrastive loss to learn fine-grained short-term dynamics by aligning each hidden state with its subsequent subgraph. To integrate information at different granularities, we design a multi-granularity attention layer that adaptively fuses the long-term clusters with the short-term trend states for each query entity. Additionally, an inter-granularity contrastive objective is employed to align these representations and enhance robustness to noisy snapshots. Experiments on four benchmark datasets demonstrate that MTRM outperforms state-of-the-art baselines by up to 5.89% in mean reciprocal rank (MRR), indicating improved robustness on large-scale noisy event streams. Moreover, MTRM provides interpretable insights into how long- and short-term temporal granularities jointly drive future-event prediction.",
-    "keywords": "Computer science, Extrapolation, Graph, Artificial intelligence, Data modeling, Knowledge graph, Data mining, Graph theory, Knowledge-based systems, Theoretical computer science, Pattern recognition (psychology), Information retrieval, Algorithm",
-    "url": "https://doi.org/10.1109/tkde.2026.3684753",
-    "doi": "https://doi.org/10.1109/tkde.2026.3684753",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7154605820"
-  },
-  "MuDPK: Knowledge Distillation With Multi-Granularity and Dynamic Priors for Graph Classification": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7154617795",
-    "author": "Baohang Wei and Yue Wang",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "MuDPK: Knowledge Distillation With Multi-Granularity and Dynamic Priors for Graph Classification",
-    "year": "2026",
-    "abstract": "Knowledge distillation technology shows significant potential in transferring the knowledge of graph neural network (GNN) teacher models to multi-layer perceptron (MLP) student models. However, the existing methods are primarily designed for node classification task and are difficult to directly apply to graph classification. Graph classification task requires knowledge transfer via the generation of graph-level soft labels. Such global supervisory signals are inherently sparse, making it difficult for the student model to capture fine-grained structural information. Additionally, the student MLP model lacks the explicit ability to handle graph structures and has a significantly different representation space from the teacher GNN which further complicates the knowledge transfer process. We address these problems by proposing multigranularity distillation with a dynamic prior knowledge framework named MuDPK. The proposed framework integrates multigranularity structural information with the dynamic prior knowledge mechanism to effectively address the challenges of sparse supervision signals and the representation bottleneck in graph classification. We first design an adaptive graph propagation-based node feature enhancement module to enhance the representation capability of the student model in a limited feature space. We then design a triple distillation loss function that includes graph-level, subgraph-level, and node-level components. We alleviate the problem of sparse supervision signals by hierarchically aligning the structural representations of the teacher-student model at different levels. Finally, we use the intermediate layer features of the teacher as both the target representation and input knowledge, dynamically adjusted by our prior knowledge mechanism. Knowledge transfer is achieved through feature alignment while the student model is regulated by adjusting the proportion of injected knowledge in a controlled manner. Extensive experiments on eight benchmark graph datasets demonstrate the effectiveness and superiority of MuDPK, which achieves an average accuracy gain of +1.37% over the baselines.",
-    "keywords": "Computer science, Prior probability, Artificial intelligence, Graph, Knowledge graph, Pattern recognition (psychology), Data mining, Machine learning, Data modeling, Graph theory, Knowledge-based systems, Distillation, Knowledge extraction, Knowledge engineering, Cut, Electronic mail, Training set",
-    "url": "https://doi.org/10.1109/tkde.2026.3684254",
-    "doi": "https://doi.org/10.1109/tkde.2026.3684254",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7154617795"
-  },
   "Furion: Efficient and Atomic Cross-Blockchain Transactions Through Multi-Future Exploration": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7154630381",
@@ -4348,6 +4317,38 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7154570477"
+  },
+  "MTRM: Multi-Granularity Trend-Aware Retrieval and Modeling for Temporal Knowledge Graph Extrapolation": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7154605820",
+    "author": "Renning Pang and Tian Lan and L Liu and Jiguo Yu and Wei Chen and Xiaosong Zhang",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "MTRM: Multi-Granularity Trend-Aware Retrieval and Modeling for Temporal Knowledge Graph Extrapolation",
+    "year": "2026",
+    "abstract": "Temporal knowledge graph (TKG) extrapolation aims to predict future, previously unseen events based on historical facts. However, most existing temporal knowledge graph extrapolation methods either focus on global cyclic regularities or on local adjacent transitions. These methods overlook the multi-granularity nature of temporal signals and often rely on heuristic fusion schemes that are sensitive to noise. To address these limitations, we propose MTRM, a Multi-granularity Trend Retrieval and Modeling framework for TKG extrapolation. Specifically, we first apply semantic clustering to retrieve a compact set of long-term trend clusters from sequences of historical subgraphs, capturing enduring interaction patterns. Then, we introduce a trend-aware attention-enhancing evolution module with an auxiliary contrastive loss to learn fine-grained short-term dynamics by aligning each hidden state with its subsequent subgraph. To integrate information at different granularities, we design a multi-granularity attention layer that adaptively fuses the long-term clusters with the short-term trend states for each query entity. Additionally, an inter-granularity contrastive objective is employed to align these representations and enhance robustness to noisy snapshots. Experiments on four benchmark datasets demonstrate that MTRM outperforms state-of-the-art baselines by up to 5.89% in mean reciprocal rank (MRR), indicating improved robustness on large-scale noisy event streams. Moreover, MTRM provides interpretable insights into how long- and short-term temporal granularities jointly drive future-event prediction.",
+    "keywords": "Computer science, Extrapolation, Graph, Artificial intelligence, Data modeling, Knowledge graph, Data mining, Graph theory, Knowledge-based systems, Theoretical computer science, Pattern recognition (psychology), Information retrieval, Algorithm",
+    "url": "https://doi.org/10.1109/tkde.2026.3684753",
+    "doi": "https://doi.org/10.1109/tkde.2026.3684753",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7154605820"
+  },
+  "MuDPK: Knowledge Distillation With Multi-Granularity and Dynamic Priors for Graph Classification": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7154617795",
+    "author": "Baohang Wei and Yue Wang",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "MuDPK: Knowledge Distillation With Multi-Granularity and Dynamic Priors for Graph Classification",
+    "year": "2026",
+    "abstract": "Knowledge distillation technology shows significant potential in transferring the knowledge of graph neural network (GNN) teacher models to multi-layer perceptron (MLP) student models. However, the existing methods are primarily designed for node classification task and are difficult to directly apply to graph classification. Graph classification task requires knowledge transfer via the generation of graph-level soft labels. Such global supervisory signals are inherently sparse, making it difficult for the student model to capture fine-grained structural information. Additionally, the student MLP model lacks the explicit ability to handle graph structures and has a significantly different representation space from the teacher GNN which further complicates the knowledge transfer process. We address these problems by proposing multigranularity distillation with a dynamic prior knowledge framework named MuDPK. The proposed framework integrates multigranularity structural information with the dynamic prior knowledge mechanism to effectively address the challenges of sparse supervision signals and the representation bottleneck in graph classification. We first design an adaptive graph propagation-based node feature enhancement module to enhance the representation capability of the student model in a limited feature space. We then design a triple distillation loss function that includes graph-level, subgraph-level, and node-level components. We alleviate the problem of sparse supervision signals by hierarchically aligning the structural representations of the teacher-student model at different levels. Finally, we use the intermediate layer features of the teacher as both the target representation and input knowledge, dynamically adjusted by our prior knowledge mechanism. Knowledge transfer is achieved through feature alignment while the student model is regulated by adjusting the proportion of injected knowledge in a controlled manner. Extensive experiments on eight benchmark graph datasets demonstrate the effectiveness and superiority of MuDPK, which achieves an average accuracy gain of +1.37% over the baselines.",
+    "keywords": "Computer science, Prior probability, Artificial intelligence, Graph, Knowledge graph, Pattern recognition (psychology), Data mining, Machine learning, Data modeling, Graph theory, Knowledge-based systems, Distillation, Knowledge extraction, Knowledge engineering, Cut, Electronic mail, Training set",
+    "url": "https://doi.org/10.1109/tkde.2026.3684254",
+    "doi": "https://doi.org/10.1109/tkde.2026.3684254",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7154617795"
   },
   "Efficient Federated Learning With Mean Block Difference-Based Global Aggregation and Patience-Based Local Training": {
     "type": "ARTICLE",
@@ -4512,22 +4513,6 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7154189550"
   },
-  "Scalable Graph Discrete Reconstruction for Efficient Multi-View Clustering": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7152429388",
-    "author": "Zhenyu Ma and Shengzhao Guo and Jingyu Wang and Feiping Nie and Xuelong Li",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "Scalable Graph Discrete Reconstruction for Efficient Multi-View Clustering",
-    "year": "2026",
-    "abstract": "Multi-view clustering (MVC) with bipartite graph has been extensively studied to rapidly handle multi-source heterogeneous information via sparse anchors. However, most existing methods follow a two-stage learning paradigm that first learns continuous label matrix and then discretizes it, not only bringing extra trade-off parameters but yielding suboptimal solutions. Also, numerous methods still exhibit limited scalability for large-scale problems. Thus, this paper proposes two novel models for discrete, trade-off parameter-free and rapid MVC. First, the Bipartite Graph Discrete Reconstruction (BGDR) model uniquely leverages the discrete label matrices of both samples and anchors to dynamically reconstruct a consensus bipartite graph across views. This concise reconstruction style eliminates redundant computations, and anchor labels enable to enrich cluster partition information during reconstruction, enhancing both accuracy and efficiency. The final clustering outcomes are directly acquired via discrete sample labels. Second, to free the optimization time overheads from the limitation of sample size, we further devise the Compact Graph Discrete Reconstruction (CGDR) model, which reconstructs a smaller compact affinity graph among anchors for significant acceleration. Original sample labels are then gained by label propagation. Systematic experiments illuminate that both models reach superior outcomes in term of efficacy and efficiency.",
-    "keywords": "Computer science, Cluster analysis, Scalability, Graph, Theoretical computer science, Graph theory, Algorithm, Algorithm design, Data mining, Data modeling, Factor graph, Artificial intelligence, Clustering coefficient, Correlation clustering, Cut",
-    "url": "https://doi.org/10.1109/tkde.2026.3682510",
-    "doi": "https://doi.org/10.1109/tkde.2026.3682510",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7152429388"
-  },
   "Horizontal Multi-Party Data Publishing Under Differential Privacy via Weight-Aware Bidirectional Generative Adversarial Networks": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7152551031",
@@ -4543,6 +4528,22 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7152551031"
+  },
+  "Scalable Graph Discrete Reconstruction for Efficient Multi-View Clustering": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7152429388",
+    "author": "Zhenyu Ma and Shengzhao Guo and Jingyu Wang and Feiping Nie and Xuelong Li",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Scalable Graph Discrete Reconstruction for Efficient Multi-View Clustering",
+    "year": "2026",
+    "abstract": "Multi-view clustering (MVC) with bipartite graph has been extensively studied to rapidly handle multi-source heterogeneous information via sparse anchors. However, most existing methods follow a two-stage learning paradigm that first learns continuous label matrix and then discretizes it, not only bringing extra trade-off parameters but yielding suboptimal solutions. Also, numerous methods still exhibit limited scalability for large-scale problems. Thus, this paper proposes two novel models for discrete, trade-off parameter-free and rapid MVC. First, the Bipartite Graph Discrete Reconstruction (BGDR) model uniquely leverages the discrete label matrices of both samples and anchors to dynamically reconstruct a consensus bipartite graph across views. This concise reconstruction style eliminates redundant computations, and anchor labels enable to enrich cluster partition information during reconstruction, enhancing both accuracy and efficiency. The final clustering outcomes are directly acquired via discrete sample labels. Second, to free the optimization time overheads from the limitation of sample size, we further devise the Compact Graph Discrete Reconstruction (CGDR) model, which reconstructs a smaller compact affinity graph among anchors for significant acceleration. Original sample labels are then gained by label propagation. Systematic experiments illuminate that both models reach superior outcomes in term of efficacy and efficiency.",
+    "keywords": "Computer science, Cluster analysis, Scalability, Graph, Theoretical computer science, Graph theory, Algorithm, Algorithm design, Data mining, Data modeling, Factor graph, Artificial intelligence, Clustering coefficient, Correlation clustering, Cut",
+    "url": "https://doi.org/10.1109/tkde.2026.3682510",
+    "doi": "https://doi.org/10.1109/tkde.2026.3682510",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7152429388"
   },
   "A Unified Perspective for Learning Graph Representations Across Multi-Level Abstractions": {
     "type": "ARTICLE",
@@ -6668,7 +6669,7 @@
     "openalex_id": "https://openalex.org/W7127106506"
   },
   "Indexing Spatio-Temporal Maritime Trajectories for Route Prediction": {
-    "type": "PARATEXT",
+    "type": "ARTICLE",
     "key": "https://openalex.org/W7127195302",
     "author": "Siya Qiu and Yihong Luo and Mauricio Collado and Qiong Luo and Jing Tang",
     "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
@@ -6828,7 +6829,7 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W4415348225",
-    "arxiv_id": "2507.04701"
+    "arxiv_id": "2411.08599"
   },
   "Communication Learning in Multi-Agent Systems From Graph Modeling Perspective": {
     "type": "ARTICLE",
@@ -7043,6 +7044,22 @@
     "openalex_id": "https://openalex.org/W7125473043",
     "arxiv_id": "2402.00292"
   },
+  "Weighted Subspace Graph Learning for High-Dimensional Data": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7125486746",
+    "author": "Guojie Li and Zhiwen Yu and Ziwei Fan and Kaixiang Yang and C L Philip Chen",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Weighted Subspace Graph Learning for High-Dimensional Data",
+    "year": "2026",
+    "abstract": "Graph-based clustering has been extensively explored and applied due to its exceptional performance. However, most existing methods operate directly in the original high-dimensional space, where complex nonlinear structures and redundant noisy features often obscure the intrinsic data distribution. Consequently, constructing a reliable similarity graph in such a space is inherently challenging, as uncertainty and noise can significantly degrade clustering performance. To address this issue, this paper proposes a novel graph-based clustering method, Weighted Subspace Graph Learning (WSGL). Specifically, WSGL leverages kernel principal component analysis (Kernel PCA) to construct multiple kernel-based subspaces, effectively capturing nonlinear structures while reducing redundancy and noise. This strategy enhances subspace features from different perspectives, providing a more comprehensive understanding of the data distribution. Next, WSGL learns pairwise relationships across these subspaces, fully exploiting their complementary information to mitigate the limitations of relying on a single original space for capturing the global data structure. Furthermore, to ensure that the learned similarity graph preserves the same number of connected components as the ground-truth clusters, we impose a low-rank constraint on the graph structure. Additionally, considering the varying quality of different subspaces, WSGL introduces a dynamic weighting mechanism that adaptively assigns weights to subspaces based on their contribution to clustering performance, allowing high-quality subspaces to play a more dominant role in the final clustering results. Extensive experiments on multiple high-dimensional datasets demonstrate that WSGL surpasses state-of-the-art methods, validating its effectiveness and superiority in complex clustering tasks.",
+    "keywords": "Computer science, Subspace topology, Graph, Artificial intelligence, Pattern recognition (psychology), Algorithm, Graph theory, Data modeling, Theoretical computer science, Algorithm design, Data mining, Training set, Feature learning",
+    "url": "https://doi.org/10.1109/tkde.2026.3656436",
+    "doi": "https://doi.org/10.1109/tkde.2026.3656436",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7125486746"
+  },
   "Privacy-Preserving Graph Similarity Matching Query Over Encrypted Graph Database": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7125538863",
@@ -7074,22 +7091,6 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7125593457"
-  },
-  "Weighted Subspace Graph Learning for High-Dimensional Data": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7125486746",
-    "author": "Guojie Li and Zhiwen Yu and Ziwei Fan and Kaixiang Yang and C L Philip Chen",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "Weighted Subspace Graph Learning for High-Dimensional Data",
-    "year": "2026",
-    "abstract": "Graph-based clustering has been extensively explored and applied due to its exceptional performance. However, most existing methods operate directly in the original high-dimensional space, where complex nonlinear structures and redundant noisy features often obscure the intrinsic data distribution. Consequently, constructing a reliable similarity graph in such a space is inherently challenging, as uncertainty and noise can significantly degrade clustering performance. To address this issue, this paper proposes a novel graph-based clustering method, Weighted Subspace Graph Learning (WSGL). Specifically, WSGL leverages kernel principal component analysis (Kernel PCA) to construct multiple kernel-based subspaces, effectively capturing nonlinear structures while reducing redundancy and noise. This strategy enhances subspace features from different perspectives, providing a more comprehensive understanding of the data distribution. Next, WSGL learns pairwise relationships across these subspaces, fully exploiting their complementary information to mitigate the limitations of relying on a single original space for capturing the global data structure. Furthermore, to ensure that the learned similarity graph preserves the same number of connected components as the ground-truth clusters, we impose a low-rank constraint on the graph structure. Additionally, considering the varying quality of different subspaces, WSGL introduces a dynamic weighting mechanism that adaptively assigns weights to subspaces based on their contribution to clustering performance, allowing high-quality subspaces to play a more dominant role in the final clustering results. Extensive experiments on multiple high-dimensional datasets demonstrate that WSGL surpasses state-of-the-art methods, validating its effectiveness and superiority in complex clustering tasks.",
-    "keywords": "Computer science, Subspace topology, Graph, Artificial intelligence, Pattern recognition (psychology), Algorithm, Graph theory, Data modeling, Theoretical computer science, Algorithm design, Data mining, Training set, Feature learning",
-    "url": "https://doi.org/10.1109/tkde.2026.3656436",
-    "doi": "https://doi.org/10.1109/tkde.2026.3656436",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7125486746"
   },
   "HCGBot: Learning Homophilous Context Graphs for Twitter Bot Detection": {
     "type": "ARTICLE",
@@ -7169,7 +7170,8 @@
     "doi": "https://doi.org/10.1109/tkde.2026.3656194",
     "venue": "TKDE2026",
     "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7124961703"
+    "openalex_id": "https://openalex.org/W7124961703",
+    "arxiv_id": "2402.01350"
   },
   "Natural Neighbor Fuzzy Approximations With Granular-Ball Representation for Outlier Detection": {
     "type": "ARTICLE",
@@ -7479,22 +7481,6 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7118178165"
   },
-  "Detecting Misinformation by Uncovering Commonsense Conflicts With LLM Workflows": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7118185239",
-    "author": "Bing Wang and Ximing Li and LI Chang-chun and Bingrui Zhao and Renchu Guan and Lin Yuanbo Wu and Jungong Han",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "Detecting Misinformation by Uncovering Commonsense Conflicts With LLM Workflows",
-    "year": "2026",
-    "abstract": "The advancement of Internet technology has spurred a rise in the dissemination of misinformation, which has had profoundly negative impacts across a wide array of fields. To address this issue, the field of Misinformation Detection (MD), which focuses on the automated identification of online misinformation, has gained significant traction among researchers. In our study, we introduce an innovative plugand- play augmentation technique for MD, termed DEtecting Misinformation by Uncovering Commonsense Conflict (DEMUC). Our approach is grounded in previous psychological research that suggests that fake content often contains commonsense. Accordingly, we develop commonsense expressions for articles to highlight potential conflicts between the inferred commonsense triplets and the established ones derived from reliable commonsense reasoning tools. According to the used tools, we induce two variants DEMUC-KLM using the knowledge language model COMET and DEMUC-LLM using the large language models. These generated expressions are then applied as augmentations to each article, enabling any MD method to be trained on these augmented datasets. Additionally, we have manually compiled a new dataset CoMis, which consists exclusively of fake articles characterized by commonsense conflicts. By integrating DEMUC with various existing MD frameworks and evaluating them on four public benchmark datasets and CoMis, our empirical findings show that both DEMUC-KLM and DEMUC-LLM consistently and significantly outperform current MD baselines, while also generating precise commonsense expressions.",
-    "keywords": "Computer science, Commonsense reasoning, Misinformation, Commonsense knowledge, Workflow, Identification (biology), Benchmark (surveying), Artificial intelligence, Data science, The Internet, Field (mathematics), Information retrieval, Crowdsourcing, Natural language processing, World Wide Web, Empirical research, Reputation, Language model, Salience (neuroscience), Legibility, Asynchronous communication",
-    "url": "https://doi.org/10.1109/tkde.2025.3650588",
-    "doi": "https://doi.org/10.1109/tkde.2025.3650588",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7118185239"
-  },
   "DLTTS: Diffusion Model for Long-Tailed Time Series Generation in Industrial Scenarios": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7118169749",
@@ -7510,6 +7496,22 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7118169749"
+  },
+  "Detecting Misinformation by Uncovering Commonsense Conflicts With LLM Workflows": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7118185239",
+    "author": "Bing Wang and Ximing Li and LI Chang-chun and Bingrui Zhao and Renchu Guan and Lin Yuanbo Wu and Jungong Han",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Detecting Misinformation by Uncovering Commonsense Conflicts With LLM Workflows",
+    "year": "2026",
+    "abstract": "The advancement of Internet technology has spurred a rise in the dissemination of misinformation, which has had profoundly negative impacts across a wide array of fields. To address this issue, the field of Misinformation Detection (MD), which focuses on the automated identification of online misinformation, has gained significant traction among researchers. In our study, we introduce an innovative plugand- play augmentation technique for MD, termed DEtecting Misinformation by Uncovering Commonsense Conflict (DEMUC). Our approach is grounded in previous psychological research that suggests that fake content often contains commonsense. Accordingly, we develop commonsense expressions for articles to highlight potential conflicts between the inferred commonsense triplets and the established ones derived from reliable commonsense reasoning tools. According to the used tools, we induce two variants DEMUC-KLM using the knowledge language model COMET and DEMUC-LLM using the large language models. These generated expressions are then applied as augmentations to each article, enabling any MD method to be trained on these augmented datasets. Additionally, we have manually compiled a new dataset CoMis, which consists exclusively of fake articles characterized by commonsense conflicts. By integrating DEMUC with various existing MD frameworks and evaluating them on four public benchmark datasets and CoMis, our empirical findings show that both DEMUC-KLM and DEMUC-LLM consistently and significantly outperform current MD baselines, while also generating precise commonsense expressions.",
+    "keywords": "Computer science, Commonsense reasoning, Misinformation, Commonsense knowledge, Workflow, Identification (biology), Benchmark (surveying), Artificial intelligence, Data science, The Internet, Field (mathematics), Information retrieval, Crowdsourcing, Natural language processing, World Wide Web, Empirical research, Reputation, Language model, Salience (neuroscience), Legibility, Asynchronous communication",
+    "url": "https://doi.org/10.1109/tkde.2025.3650588",
+    "doi": "https://doi.org/10.1109/tkde.2025.3650588",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7118185239"
   },
   "Account Risk Detection in Large-Scale Financial Graphs With Auxiliary Asset Prediction": {
     "type": "ARTICLE",
@@ -7677,6 +7679,23 @@
     "openalex_id": "https://openalex.org/W4406133446",
     "arxiv_id": "2501.02194"
   },
+  "G-OSR: A Comprehensive Benchmark for Graph Open-Set Recognition": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W4415081977",
+    "author": "Yicong Dong and Rundong He and Guangyao Chen and Wentao Zhang and Zhongyi Han and Jieming Shi and Yilong Yin",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "G-OSR: A Comprehensive Benchmark for Graph Open-Set Recognition",
+    "year": "2026",
+    "abstract": "Graph Neural Networks (GNNs) have achieved significant success in machine learning, with wide applications in social networks, bioinformatics, knowledge graphs, and other fields. Most research assumes ideal closed-set environments. However, in real-world open-set environments, graph learning models face challenges in robustness and reliability due to unseen classes. This highlights the need for Graph Open-Set Recognition (GOSR) methods to address these issues and ensure effective GNN application in practical scenarios. Research in GOSR is in its early stages, with a lack of a comprehensive benchmark spanning diverse tasks and datasets to evaluate methods. Moreover, traditional methods, Graph Out-of-Distribution Detection (GOODD), GOSR, and Graph Anomaly Detection (GAD) have mostly evolved in isolation, with little exploration of their interconnections or potential applications to GOSR. To fill these gaps, we introduceG-OSR, a comprehensive benchmark for evaluating GOSR methods at both the node and graph levels, using datasets from multiple domains to ensure fair and standardized comparisons of effectiveness and efficiency across traditional, GOODD, GOSR, and GAD methods. The results offer critical insights into the generalizability and limitations of current GOSR methods and provide valuable resources for advancing research in this field through systematic analysis of diverse approaches.",
+    "keywords": "Generalizability theory, Computer science, Graph, Robustness (evolution), Machine learning, Artificial intelligence, Benchmark (surveying), Interpretability, Benchmarking, Anomaly detection, Data mining, Power graph analysis, Field (mathematics), Theoretical computer science, Deep learning, Artificial neural network, Data science, Graph theory",
+    "url": "https://doi.org/10.1109/tkde.2026.3762537",
+    "doi": "https://doi.org/10.1109/tkde.2026.3762537",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W4415081977",
+    "arxiv_id": "2503.00476"
+  },
   "Revisiting Energy-Based Model for Out-of-Distribution Detection": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W4405089005",
@@ -7711,6 +7730,23 @@
     "openalex_id": "https://openalex.org/W4416353963",
     "arxiv_id": "2511.12106"
   },
+  "STELLA: Guiding Large Language Models for Time Series Forecasting with Semantic Abstractions": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W4417087066",
+    "author": "Junjie Fan and Hongye Zhao and Linduo Wei and Jiayu Rao and Guanghuan Li and Jiaxin Yuan and Wenqi Xu and Yong Qi",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "STELLA: Guiding Large Language Models for Time Series Forecasting with Semantic Abstractions",
+    "year": "2026",
+    "abstract": "Recent adaptations of Large Language Models (LLMs) for time series forecasting often fail to effectively enhance information for raw series, leaving LLM reasoning capabilities underutilized. Existing prompting strategies rely on static correlations rather than generative interpretations of dynamic behavior, lacking critical global and instance-specific context. To address this, we propose STELLA (Semantic-Temporal Alignment with Language Abstractions), a framework that systematically mines and injects structured supplementary and complementary information. STELLA employs a dynamic semantic abstraction mechanism that decouples input series into trend, seasonality, and residual components. It then translates intrinsic behavioral features of these components into Hierarchical Semantic Anchors: a Corpus-level Semantic Prior (CSP) for global context and a Fine-grained Behavioral Prompt (FBP) for instance-level patterns. Using these anchors as prefix-prompts, STELLA guides the LLM to model intrinsic dynamics. Experiments on eight benchmark datasets demonstrate that STELLA outperforms state-of-the-art methods in long- and short-term forecasting, showing superior generalization in zero-shot and few-shot settings. Ablation studies further validate the effectiveness of our dynamically generated semantic anchors.",
+    "keywords": "STELLA (programming language), Computer science, Benchmark (surveying), Context (archaeology), Generalization, Artificial intelligence, Abstraction, Semantics (computer science), Generative grammar, Language model, Generative model, Natural language processing, Semantic data model, Machine learning, Representation (politics), Series (stratigraphy), Scheme (mathematics), Time series, Residual, Semantic computing, Raw data, Mechanism (biology), Context model",
+    "url": "https://doi.org/10.1109/tkde.2026.3763683",
+    "doi": "https://doi.org/10.1109/tkde.2026.3763683",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W4417087066",
+    "arxiv_id": "2512.04871"
+  },
   "STORM: Exploiting Spatiotemporal Continuity for Trajectory Similarity Learning in Road Networks": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7117893800",
@@ -7727,6 +7763,23 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7117893800"
   },
+  "Personalized Federated Social Bot Detection via Cooperative Reinforced Contrastive Adversarial Distillation": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7154350345",
+    "author": "Yingguang Yang and Hao Liu and Xin Zhang and Yunhui Liu and Yutong Xia and Qi Wu and Hao Peng and Taoran Liang and Bin Chong and Tieke He and Philip S. Yu",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Personalized Federated Social Bot Detection via Cooperative Reinforced Contrastive Adversarial Distillation",
+    "year": "2026",
+    "abstract": "Social bot detection is critical to the stability and security of online social platforms. However, current state-of-the-art bot detection models are largely developed in isolation, overlooking the benefits of leveraging shared detection patterns across platforms to improve performance and promptly identify emerging bot variants. The heterogeneity of data distributions across platforms further complicates the design of an effective cross-platform detection framework. To address these challenges, we propose FEDRIO (PersonalizedFederated Social Bot Detection with CooperativeReinforced Contrastive Adversarial Distillation). We first introduce an adaptive message-passing module as the graph neural network backbone for each client. To facilitate efficient knowledge sharing of global data distributions, we design a federated knowledge extraction mechanism based on generative adversarial networks. Additionally, we employ a multi-stage adversarial contrastive learning strategy to reduce the divergence between local and global models. Finally, we adopt neuron-level server-side parameter aggregation and a client-side controller, trained by reinforcement learning, that sets in each round how much of the global model a client absorbs. Extensive experiments on two real-world social bot detection benchmarks, run over twenty seeds with validation-selected checkpoints and paired significance tests, demonstrate that FEDRIO outperforms state-of-the-art federated learning baselines in global detection accuracy, communication cost, and feature space consistency, leading the strongest federated baseline by up to 7.4 macro-F1 points with the margin widening as label skew sharpens, while remaining within 1.6 accuracy points of the strongest centralized detector although every client sees only its own accounts and the edges among them.",
+    "keywords": "Computer science, Adversarial system, Machine learning, Artificial intelligence, Consistency (knowledge bases), Feature vector, Reinforcement learning, Federated learning, Isolation (microbiology), Scheme (mathematics), Graph, Feature learning, Divergence (linguistics), Feature (linguistics), Feature extraction, Data mining, Access control, Robot, Social media, Generative grammar, Stability (learning theory), Key (lock), Control (management), Space (punctuation), Information privacy, Exploit, Anomaly detection, Generative model, Data sharing",
+    "url": "https://doi.org/10.1109/tkde.2026.3761105",
+    "doi": "https://doi.org/10.1109/tkde.2026.3761105",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7154350345",
+    "arxiv_id": "2604.10678"
+  },
   "Multi-view Unsupervised Feature Selection Based on Dual Anchor Structure": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7166556813",
@@ -7742,6 +7795,23 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7166556813"
+  },
+  "LQRS: Runtime-Aware Learned Query Optimization Framework for Spark SQL": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7215846836",
+    "author": "JiaHao He and Yutao Cui and Cuiping Li and Jikang Jiang and Yuheng Hou and Hong Chen",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "LQRS: Runtime-Aware Learned Query Optimization Framework for Spark SQL",
+    "year": "2026",
+    "abstract": "The query optimizer is a fundamental component of database management systems. Recent studies show that learned query optimizers (LQOs) can outperform traditional cost-based query optimizers. However, most LQO methods remain limited to pre-execution optimization: they make decisions before execution based on estimated statistics and cannot benefit from runtime observations revealed during query execution, which may expose further opportunities for improvement. In this paper, we extend learned query optimization from the pre-execution phase into the in-execution phase and realize this idea through LQRS, a runtime-aware learned query optimization framework built on Spark SQL. LQRS leverages the adaptive query execution foundation of Spark SQL to collect runtime feedback and refine decisions for the remaining plan during execution. Specifically, LQRS employs a curriculum reinforcement learning strategy and unifies pre-execution and in-execution optimization within a single decision process, allowing knowledge acquired from runtime feedback to improve pre-execution planning. Furthermore, we design a plug-and-play planner extension based on the extensibility interfaces of Spark SQL, enabling online plan adaptation. Experiments on Spark SQL show that LQRS reduces end-to-end execution time by up to 90% compared with learned query optimizers and re-optimization methods.",
+    "keywords": "Computer science, SQL, SPARK (programming language), Query optimization, Query by Example, Query language, Database query, Sargable, Data mining, Database, Relational database, Query expansion, Data modeling, Information retrieval, Object Query Language, Programming language, Language Integrated Query, Spatial query, Algorithm design",
+    "url": "https://doi.org/10.1109/tkde.2026.3739800",
+    "doi": "https://doi.org/10.1109/tkde.2026.3739800",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7215846836",
+    "arxiv_id": "2510.10580"
   },
   "A Survey on Multimodal LLMs from the Perspective of Input-Output Space Extension": {
     "type": "ARTICLE",
@@ -7792,23 +7862,6 @@
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7161970460"
   },
-  "LQRS: Runtime-Aware Learned Query Optimization Framework for Spark SQL": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7215846836",
-    "author": "JiaHao He and Yutao Cui and Cuiping Li and Jikang Jiang and Yuheng Hou and Hong Chen",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "LQRS: Runtime-Aware Learned Query Optimization Framework for Spark SQL",
-    "year": "2026",
-    "abstract": "The query optimizer is a fundamental component of database management systems. Recent studies show that learned query optimizers (LQOs) can outperform traditional cost-based query optimizers. However, most LQO methods remain limited to pre-execution optimization: they make decisions before execution based on estimated statistics and cannot benefit from runtime observations revealed during query execution, which may expose further opportunities for improvement. In this paper, we extend learned query optimization from the pre-execution phase into the in-execution phase and realize this idea through LQRS, a runtime-aware learned query optimization framework built on Spark SQL. LQRS leverages the adaptive query execution foundation of Spark SQL to collect runtime feedback and refine decisions for the remaining plan during execution. Specifically, LQRS employs a curriculum reinforcement learning strategy and unifies pre-execution and in-execution optimization within a single decision process, allowing knowledge acquired from runtime feedback to improve pre-execution planning. Furthermore, we design a plug-and-play planner extension based on the extensibility interfaces of Spark SQL, enabling online plan adaptation. Experiments on Spark SQL show that LQRS reduces end-to-end execution time by up to 90% compared with learned query optimizers and re-optimization methods.",
-    "keywords": "Computer science, SQL, SPARK (programming language), Query optimization, Query by Example, Query language, Database query, Sargable, Data mining, Database, Relational database, Query expansion, Data modeling, Information retrieval, Object Query Language, Programming language, Language Integrated Query, Spatial query, Algorithm design",
-    "url": "https://doi.org/10.1109/tkde.2026.3739800",
-    "doi": "https://doi.org/10.1109/tkde.2026.3739800",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7215846836",
-    "arxiv_id": "2510.10580"
-  },
   "RAQS-SQL: Schema and Value Ambiguity Resolution in Text-to-SQL": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7220420742",
@@ -7824,6 +7877,22 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7220420742"
+  },
+  "Dual Curriculum Learning Training Guided Graph Autoencoder for Anomaly Detection": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7221176157",
+    "author": "Y. Z. Zhang and Xuexiong Luo and Mingkang Li and Hao Ming Peng and Zhao Li and Fu Lin and Shuai Ma",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Dual Curriculum Learning Training Guided Graph Autoencoder for Anomaly Detection",
+    "year": "2026",
+    "abstract": "Graph Anomaly Detection (GAD) aims to identify nodes deviating from normal behavior patterns in graphs. However, prevailing graph autoencoder (GAE)-based GAD methods face challenges including class imbalance, homophily trap and efficiency issues. Moreover, revisiting the GAE-based framework reveals that most existing approaches overlook data quality and treat all data indiscriminately. While curriculum learning has demonstrated low-quality data is detrimental to model training, our preliminary experiments verify that removing such data from training sets can enhance model performance and significantly reduce training time. Building on this insight, we design a dual curriculum learning strategy to optimize the traditional GAE-based anomaly detection framework, addressing the aforementioned challenges. Specifically, we propose a non-learning local inconsistency analysis method to calculate node difficulty scores, then use pacing functions to partition curricula based on these scores. In the first training stage, we pre-train the graph encoder with these curricula to capture simple yet typical graph features. In the second stage, an anti-curriculum strategy trains a new decoder to enhance sensitivity to anomalous features, before performing anomaly detection on the trained GAE framework. Experiments on five real-world datasets demonstrate our method's advanced detection performance and higher efficiency.",
+    "keywords": "Computer science, Autoencoder, Artificial intelligence, Anomaly detection, Dual (grammatical number), Training (meteorology), Graph, Training set, Machine learning, Pattern recognition (psychology), Feature learning, Support vector machine, Deep learning, One-class classification, Anomaly (physics), Data modeling, Data mining, Feature extraction, Graph theory, Curriculum, Task analysis",
+    "url": "https://doi.org/10.1109/tkde.2026.3742168",
+    "doi": "https://doi.org/10.1109/tkde.2026.3742168",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7221176157"
   },
   "UniGFM-RAG: Unify Graph Foundation Models and Large Language Models for End-to-End Retrieval and Reasoning": {
     "type": "ARTICLE",
@@ -8067,22 +8136,6 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7220937034"
-  },
-  "Dual Curriculum Learning Training Guided Graph Autoencoder for Anomaly Detection": {
-    "type": "ARTICLE",
-    "key": "https://openalex.org/W7221176157",
-    "author": "Y. Z. Zhang and Xuexiong Luo and Mingkang Li and Hao Ming Peng and Zhao Li and Fu Lin and Shuai Ma",
-    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
-    "journal": "IEEE Transactions on Knowledge and Data Engineering",
-    "title": "Dual Curriculum Learning Training Guided Graph Autoencoder for Anomaly Detection",
-    "year": "2026",
-    "abstract": "Graph Anomaly Detection (GAD) aims to identify nodes deviating from normal behavior patterns in graphs. However, prevailing graph autoencoder (GAE)-based GAD methods face challenges including class imbalance, homophily trap and efficiency issues. Moreover, revisiting the GAE-based framework reveals that most existing approaches overlook data quality and treat all data indiscriminately. While curriculum learning has demonstrated low-quality data is detrimental to model training, our preliminary experiments verify that removing such data from training sets can enhance model performance and significantly reduce training time. Building on this insight, we design a dual curriculum learning strategy to optimize the traditional GAE-based anomaly detection framework, addressing the aforementioned challenges. Specifically, we propose a non-learning local inconsistency analysis method to calculate node difficulty scores, then use pacing functions to partition curricula based on these scores. In the first training stage, we pre-train the graph encoder with these curricula to capture simple yet typical graph features. In the second stage, an anti-curriculum strategy trains a new decoder to enhance sensitivity to anomalous features, before performing anomaly detection on the trained GAE framework. Experiments on five real-world datasets demonstrate our method's advanced detection performance and higher efficiency.",
-    "keywords": "Computer science, Autoencoder, Artificial intelligence, Anomaly detection, Dual (grammatical number), Training (meteorology), Graph, Training set, Machine learning, Pattern recognition (psychology), Feature learning, Support vector machine, Deep learning, One-class classification, Anomaly (physics), Data modeling, Data mining, Feature extraction, Graph theory, Curriculum, Task analysis",
-    "url": "https://doi.org/10.1109/tkde.2026.3742168",
-    "doi": "https://doi.org/10.1109/tkde.2026.3742168",
-    "venue": "TKDE2026",
-    "venue_track": "DB",
-    "openalex_id": "https://openalex.org/W7221176157"
   },
   "Consistency-Guided Anchor in Multi-view Subspace Clustering with Prior-Aware Tensor Norm": {
     "type": "ARTICLE",
@@ -8750,7 +8803,7 @@
     "journal": "IEEE Transactions on Knowledge and Data Engineering",
     "title": "Rumor Rebound and Emotional Persistence: Update-Constrained Mitigation on Multilayer Networks",
     "year": "2026",
-    "abstract": "",
+    "abstract": "Rumor mitigation with infrequent action updates must address emotion that continues to spread between reviews and after intervention ends. We develop the Emotion-aware Allocation and Review (EAR) framework, based on piecewise constant optimal control on multilayer networks. We derive conditions showing when persistent emotion allows rumor growth and what intervention suppresses it. EAR plans delivery reduction and communication over the full horizon, accounting for their effects throughout each holding interval. An explicit emotional upper bound then gives sufficient durations for maintaining a prescribed bound on weighted sharing in the group model. Simulations using real social-network contacts show that, at fixed review times, joint schedules lower cumulative sharing and emotion during intervention with over one fifth less resource than optimized constant action. Equal-input comparisons show the benefit of timing. After withdrawal, however, constant action leaves less sharing, and individual contacts reveal emotion-amplified rebound missed by group predictions. Consequently, EAR links resource-efficient action planning to when those actions should be reviewed and how propagation can resume after withdrawal.",
     "keywords": "Computer science, Rumor, Computer security, Computer network, Electronic mail, Artificial intelligence, Data modeling, Data visualization, Mobile telephony, Perspective (graphical), Algorithm design",
     "url": "https://doi.org/10.1109/tkde.2026.3758806",
     "doi": "https://doi.org/10.1109/tkde.2026.3758806",
@@ -8934,5 +8987,133 @@
     "venue": "TKDE2026",
     "venue_track": "DB",
     "openalex_id": "https://openalex.org/W7242640598"
+  },
+  "Noisy Multi-Teacher Data-Free Adversarial Knowledge Distillation for Click-Through Rate Prediction": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7247542954",
+    "author": "Tingting Liang and Yitao Huang and Yuyu Yin and Congying Xia",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Noisy Multi-Teacher Data-Free Adversarial Knowledge Distillation for Click-Through Rate Prediction",
+    "year": "2026",
+    "abstract": "Conventional knowledge distillation (KD) for Click-Through Rate (CTR) prediction relies on amount of historical interaction data. However, accessing raw data is not practical, especially in the scenarios with privacy concerns or legal constraints. A feasible solution is conducting distillation for CTR prediction in zero-shot scenario, namely data-free KD. Two primary phases of data-free KD is data generation and model distillation. Previous works generate the positive and negative samples of high-confidence from historical recommenders based on model inversion to achieve distillation without data. Promising as these methods might be, there still exist issues in both crucial phases of data-free KD. One is the overfitting of distilled model caused by the simple generated data, the other one is the introduction of feature shifts caused by the failure of distinguishing the discrimination of different teacher models. To address these issues, this work proposes an adversarial generative learning method without restriction on difficult samples for data generation and model distillation. Specifically, we design two ways of generating samples with noise and use the predictions of teacher model to obtain the soft labels rather than the discrete ones. The fine-grained soft labels are conducive to keep the samples of low-confidence which retain the features of moderate preferences. Furthermore, a noisy multi-teacher integrated recommender is proposed to discriminate the generated labels and guide the student model distillation. The recommender is equipped with a masked gating mechanism to mitigate the influence of shifts introduced by the noisy teachers. Extensive experiments conducted on three public datasets demonstrates the effectiveness of the proposed method over the state-of-the-art models in data-free CTR task.",
+    "keywords": "Computer science, Adversarial system, Artificial intelligence, Data mining, Distillation, Machine learning, Noise (video), Algorithm design, Data modeling, Knowledge-based systems, Noisy data, Algorithm, Key (lock), Pattern recognition (psychology), Noise measurement, Electronic mail",
+    "url": "https://doi.org/10.1109/tkde.2026.3760818",
+    "doi": "https://doi.org/10.1109/tkde.2026.3760818",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7247542954"
+  },
+  "FMPINN: Data-Efficient Fractional-Order Multi-Physics-Informed Neural Networks for Global Ocean Spatio-Temporal Forecasting": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7247642747",
+    "author": "Linfei Cao and Jiabao Wen and Meng Xi and Zhijing Wang and Jiachen Yang and Wen Bing Lu and Xinbo Gao",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "FMPINN: Data-Efficient Fractional-Order Multi-Physics-Informed Neural Networks for Global Ocean Spatio-Temporal Forecasting",
+    "year": "2026",
+    "abstract": "Global ocean forecasting is a challenging multivariate spatio-temporal prediction task, involving strongly coupled variables, nonlocal interactions, and memory effects. Existing deep models are efficient but often lack physical consistency, while conventional PINNs struggle to capture long-memory and long-range dynamics. To address these challenges, we propose a fractional-order multi-physics-informed neural network (FMPINN) for global ocean forecasting. FMPINN integrates an autoregressive encoder-decoder Transformer with Grünwald–Letnikov (GL) fractional operators to encode nonlocal physical priors into the forecasting process. It further incorporates coupled physical residuals for temperature, salinity, horizontal momentum, and sea surface height, with adaptive learning of fractional orders and spatially varying diffusion coefficients. Experiments on the GLORYS12 reanalysis dataset show that FMPINN achieves competitive forecasting performance against strong deep learning baselines and state-of-the-art AI-driven ocean forecasting models, including XiHe and WenHai, while using only 5% of the training data. Moreover, the proposed model exhibits superior physical consistency in its predictions.",
+    "keywords": "Computer science, Artificial neural network, Artificial intelligence, Data mining, Data modeling, Backpropagation, Technology forecasting, Weather forecasting, Time series, Machine learning, Algorithm design, Sea surface temperature, Field (mathematics), Radar tracker, Intelligent Network, Remote sensing",
+    "url": "https://doi.org/10.1109/tkde.2026.3760877",
+    "doi": "https://doi.org/10.1109/tkde.2026.3760877",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7247642747"
+  },
+  "Embrace the Conflict: Contradiction Graph Optimization for Multi-Hop Agentic RAG": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7247676749",
+    "author": "Li Sun and Xichan Wang and Longzhu He and Zhongbao Zhang and Raymond Chi-Wing Wong and Sen Su and Philip S. Yu",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Embrace the Conflict: Contradiction Graph Optimization for Multi-Hop Agentic RAG",
+    "year": "2026",
+    "abstract": "Agentic Retrieval-Augmented Generation (RAG) has emerged as a promising strategy for multi-hop question answering, yet it inherently struggles with cascading error propagation during complex reasoning. Existing mitigation methods primarily relied on point-wise self-verification, set-wise evidence selection, or chain-of-thought enhanced retrieval. Despite achieving encouraging results, they still evaluate retrieved candidates independently. This independent scoring paradigm fails to capture structural contradictions among candidates and therefore remains vulnerable to the propagation of factual errors. To address this issue, we shift the paradigm from independent evaluation to collaborative analysis. We propose a novel idea of collaboratively analyzing retrieved candidates by introducing a Candidate Contradiction Graph (CCG). Specifically, we design a ConfliGO framework that formulates hop-level verification as a combinatorial optimization problem, where we extract a strictly consistent evidence subset by solving a Maximum Weight Independent Set (MWIS) problem over the CCG. Additionally, we contribute an adversarial conflict-injection benchmark, MultiHop-Conflict, for more comprehensive multi-hop question answering. We evaluate ConfliGO on four public benchmarks and MultiHop-Conflict, achieving the highest scores among all evaluated methods, with a 16.8% improvement in Conf.-Avg on MultiHop-Conflict. Codes are available athttps://github.com/DOggPp/ConfliGO.",
+    "keywords": "Computer science, Contradiction, Theoretical computer science, Graph, Graph theory, Artificial intelligence, Algorithm, History of computing, Data modeling, Algorithm design",
+    "url": "https://doi.org/10.1109/tkde.2026.3760928",
+    "doi": "https://doi.org/10.1109/tkde.2026.3760928",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7247676749"
+  },
+  "GamerKAN: Graph-Aware Mixture of Experts for Recommendation With Kolmogorov-Arnold Networks": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7247807742",
+    "author": "Anchen Li and Huan Huo and Farookh Khadeer Hussain and Guandong Xu",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "GamerKAN: Graph-Aware Mixture of Experts for Recommendation With Kolmogorov-Arnold Networks",
+    "year": "2026",
+    "abstract": "Graph-based recommenders mostly leverage graph neural networks to model users and items for recommendation. We believe that they can be further improved and explored in two aspects. First, they mainly rely on fixed neighborhood aggregation schemes (e.g., one-hop aggregation), which may be insufficient because different user and item nodes can benefit from signals at varying hop ranges in graphs. Second, most methods conduct neighborhood aggregation linearly or via nonlinear projections (e.g., MLPs). Kolmogorov-Arnold Networks (KANs), recently introduced with strong data-fitting capabilities, provide a promising direction for neighborhood feature transformation. To this end, in this paper, we propose GamerKAN, a novel Graph-Aware Mixture of Experts (MoE) Recommendation method based on KANs. Specifically, the graph-aware MoE in GamerKAN adaptively captures distinct graph relational signals from a set of neighborhoods at different ranges, thereby integrating diverse graph patterns into user and item embedding modeling. Within each expert network of graph-aware MoE, four KAN-based sub-expert networks with distinct basis functions (i.e., B-spline, Fourier, Radial, and Bernstein) are employed to transform features after neighborhood aggregation, enabling better adaptation to diverse graph structural characteristics. We conduct extensive experiments on the six benchmark datasets across the three tasks (i.e., collaborative filtering, social recommendation, and heterogeneous information recommendation). Experimental results show that our GamerKAN method achieves strong performance. The source code and datasets are publicly available at this repository.",
+    "keywords": "Computer science, Data mining, Artificial intelligence, Information retrieval, Recommender system, Data modeling, Electronic mail, Algorithm design, Knowledge-based systems, Key (lock)",
+    "url": "https://doi.org/10.1109/tkde.2026.3760852",
+    "doi": "https://doi.org/10.1109/tkde.2026.3760852",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7247807742"
+  },
+  "Multilingual Causal Reasoning for Medical Question Answering": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7249534096",
+    "author": "Huaming Du and Kaijun Jin and Yijie Huang and Cancan Feng and Yu Zhao and Gang Kou and Guisong Liu and Carl Yang",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Multilingual Causal Reasoning for Medical Question Answering",
+    "year": "2026",
+    "abstract": "Integrating Large Language Models (LLMs) with Knowledge Graphs (KGs) has achieved significant progress in medical question answering (medical QA) tasks. However, the fact that KGs can only represent correlations between entities, as well as the limited comprehensiveness of medical knowledge contained in KGs constructed from monolingual training data, have long remained major challenges in the medical QA domain. To bridge these critical knowledge gaps, this paper proposesMCRM(Multilingual Causal Reasoning Model), a multilingual causal reasoning framework. By constructing multilingual causal graphs, MCRM enables LLMs to perform medical QA tasks more effectively. Specifically, in the variable proposal stage, we first adopt a hierarchical multi-agent collaboration mechanism to automatically propose new causal variables for datasets across different languages. Subsequently, we design an LLM-based variable value extraction method to obtain the corresponding values of these variables. Based on the resulting variable-value matrix, we apply the LiNGAM algorithm to construct directed acyclic graphs (DAGs), and then fuse the DAGs derived from multiple language datasets into a unified final DAG. Grounded in this final DAG, we conduct a comprehensive evaluation of MCRM across multiple tasks. Extensive experimental results demonstrate the effectiveness of MCRM. Compared with the second-best method, our approach achieves an average improvement of 6% in ACC on medical QA tasks, a 33% improvement in the NHD ratio on causal discovery tasks, and a 43% improvement in success rate on missing variable proposal tasks. Furthermore, on medical QA tasks using the Cancer and Diabetes datasets, modeling multilingual data yields performance gains of 3.3% and 4.6%, respectively, while the use of causal graphs further improves model performance by 6.9% and 3.4%, respectively.",
+    "keywords": "Computer science, Question answering, Natural language processing, Artificial intelligence, Semantics (computer science), Knowledge representation and reasoning, Information retrieval, Linguistics, Computational linguistics, Automated reasoning, Knowledge-based systems, Natural language, Case-based reasoning, Pragmatics, Model-based reasoning, Information extraction",
+    "url": "https://doi.org/10.1109/tkde.2026.3761797",
+    "doi": "https://doi.org/10.1109/tkde.2026.3761797",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7249534096"
+  },
+  "KGC-ABM: A Knowledge-Graph-Centered Framework for Agent-Based Modeling": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7250223916",
+    "author": "Ziyang Jiang and Guangyao Chen and Zhao Xu",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "KGC-ABM: A Knowledge-Graph-Centered Framework for Agent-Based Modeling",
+    "year": "2026",
+    "abstract": "Agent-based modeling (ABM) is used to study complex systems, including social, urban, and traffic systems. The introduction of large language models (LLMs) into ABM improves agent capabilities in semantic understanding, task reasoning, natural-language interaction, and adaptive behavior generation. However, most LLM-based ABM systems organize agent experiences, tasks, and interactions through natural-language memory streams. In long-term simulations, this design is affected by context-window limits, retrieval errors, and hallucinatory generation. These issues weaken state consistency, evidence traceability, and multi-agent coordination. Knowledge graphs can represent entities, relations, event provenance, and state updates, providing structured support for evidence organization and state maintenance. This paper proposes KGC-ABM, an LLM-based ABM framework that uses a dynamic knowledge graph as the runtime cognitive state layer. KGC-ABM represents tasks, events, messages, social relations, agent states, and execution traces as retrievable and updatable graph objects. It closes the loop from perception and decision-making to execution feedback through visibility-controlled perception, typed graph activation, graph-grounded decision context construction, engine validation, and graph writeback. Experiments in a community simulation show that KGC-ABM improves task success, temporal margins, and evidence-grounded agent explanations over a natural-language-memory baseline. This study provides a graph-based state management approach for reliable LLM-based ABM. Code and data availability:https://github.com/Ziyang-Jiang916/KGC-ABM.",
+    "keywords": "Computer science, Data modeling, Data mining, Context model, Artificial intelligence, Algorithm design, Key (lock), Electronic mail, Algorithm, Solid modeling",
+    "url": "https://doi.org/10.1109/tkde.2026.3762478",
+    "doi": "https://doi.org/10.1109/tkde.2026.3762478",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7250223916"
+  },
+  "Exploring the Familiar Taste of Toxicity: A Causal Influence Analysis of Toxic Comments on Internet Forums": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7250355304",
+    "author": "Kwanwoo Kim and Jian Cui and Minkyoo Song and Seungwon Shin",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "Exploring the Familiar Taste of Toxicity: A Causal Influence Analysis of Toxic Comments on Internet Forums",
+    "year": "2026",
+    "abstract": "Online communication has become a significant channel for social influence among individuals. However, online antisocial behavior, particularly toxicity, can have severe impacts on nearby social individuals through online social influence. Understanding the causal influence of toxicity, however, has not been studied in academia. This paper presents a novel method for measuring the causal influence of toxicity on social networks using instrumental variable estimation that uses public user profiles as instruments. We analyzed three large internet forum datasets, including 6.5 million comments from 435,000 users over the past 12 years, and used Google's Perspective API to assess the toxicity of each comment. Our results provide strong evidence that toxicity in internet forums is contagious and hinders the activity of other users. We also found that the negative influences of toxicity vary among different types of users and that the long-term influence trends differ across the three datasets. Our findings suggest the potential for explosive diffusion of toxicity in internet forums and call for careful efforts to mitigate this spread.",
+    "keywords": "The Internet, Taste, Computer science, Internet privacy, Psychology, World Wide Web, Social psychology, Electronic mail, Internet users, Internet research",
+    "url": "https://doi.org/10.1109/tkde.2026.3762576",
+    "doi": "https://doi.org/10.1109/tkde.2026.3762576",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7250355304"
+  },
+  "HIB-Rec: Mitigating In-History Bias for Adaptive Intent-Aware Session-Based Recommendation": {
+    "type": "ARTICLE",
+    "key": "https://openalex.org/W7251863682",
+    "author": "Linjiang Guo and Nitin Bisht and Shiqing Wu and Guandong Xu",
+    "booktitle": "IEEE Transactions on Knowledge and Data Engineering",
+    "journal": "IEEE Transactions on Knowledge and Data Engineering",
+    "title": "HIB-Rec: Mitigating In-History Bias for Adaptive Intent-Aware Session-Based Recommendation",
+    "year": "2026",
+    "abstract": "",
+    "keywords": "Computer science, Data mining, Artificial intelligence, Data modeling, Recommender system, Algorithm design, Adaptive system, Electronic mail, Key (lock), Machine learning",
+    "url": "https://doi.org/10.1109/tkde.2026.3759414",
+    "doi": "https://doi.org/10.1109/tkde.2026.3759414",
+    "venue": "TKDE2026",
+    "venue_track": "DB",
+    "openalex_id": "https://openalex.org/W7251863682"
   }
 }

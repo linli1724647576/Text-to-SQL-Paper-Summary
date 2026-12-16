@@ -11230,7 +11230,7 @@
   "Differentially Private Sliced Wasserstein Distance": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2021-differentially-private-sliced-wasserstein-distance",
-    "author": "Alain Rakotomamonjy and Ralaivola Liva and Proceedings of the 38th International Conference on Machine Learning and PMLR 139:8810-8820",
+    "author": "Alain Rakotomamonjy and Liva Ralaivola and Proceedings of the 38th International Conference on Machine Learning and PMLR 139:8810-8820",
     "booktitle": "ICML Conference",
     "title": "Differentially Private Sliced Wasserstein Distance",
     "year": "2021",

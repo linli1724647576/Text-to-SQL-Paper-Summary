@@ -180,7 +180,7 @@
   "SEFRQO-Plus: a self-evolving query optimizer via large language models and retrieval-augmented generation": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7222048420",
-    "author": "Hanwen Liu and Q. Zhang and Ryan Marcus and Ibrahim Sabek",
+    "author": "Hanwen Liu and Q. Zhang and Ryan C. Marcus and Ibrahim Sabek",
     "booktitle": "The VLDB Journal",
     "journal": "The VLDB Journal",
     "title": "SEFRQO-Plus: a self-evolving query optimizer via large language models and retrieval-augmented generation",
@@ -212,7 +212,7 @@
   "TFB-2: benchmarking and automated ensemble for time series forecasting": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7214111211",
-    "author": "Zhengyu Li and Xingjian Wu and Xiangfei Qiu and Jilin Hu and Lekui Zhou and Chenjuan Guo and Aoying Zhou and Christian S. Jensen and Zhenli Sheng and Bin Yang",
+    "author": "Zhengyu Li and Xingjian Wu and Xiangfei Qiu and Jilin Hu and Lekui Zhou and Chenjuan Guo and Aoying Zhou and Christian Søndergaard Jensen and Zhenli Sheng and Bin Yang",
     "booktitle": "The VLDB Journal",
     "journal": "The VLDB Journal",
     "title": "TFB-2: benchmarking and automated ensemble for time series forecasting",
@@ -228,7 +228,7 @@
   "VLDB S.I.: harnessing the power of foundation models for data management": {
     "type": "EDITORIAL",
     "key": "https://openalex.org/W7213441194",
-    "author": "Melisachew Wudage Chekol and Çağatay Demiralp and George Fletcher and Paul Groth and Yannis Velegrakis",
+    "author": "Melisachew Wudage Chekol and Çağatay Demiralp and George H. L. Fletcher and Paul Groth and Yannis Velegrakis",
     "booktitle": "The VLDB Journal",
     "journal": "The VLDB Journal",
     "title": "VLDB S.I.: harnessing the power of foundation models for data management",
@@ -326,7 +326,7 @@
   "Towards robust and interactive text-to-visualization translation: enhancing model robustness and mitigating ambiguity in natural language queries": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7203861014",
-    "author": "Jinwei Lu and Wenxin Xu and Yuanfeng Song and Haodi Zhang and Chen Zhang and Kaishun Wu and Xiaoyong Wei and Raymond Chi-Wing Wong",
+    "author": "Jinwei Lu and Wenxin Xu and Yuanfeng Song and Haodi Zhang and Chen Jason Zhang and Kaishun Wu and Xiaoyong Wei and Raymond Chi-Wing Wong",
     "booktitle": "The VLDB Journal",
     "journal": "The VLDB Journal",
     "title": "Towards robust and interactive text-to-visualization translation: enhancing model robustness and mitigating ambiguity in natural language queries",
@@ -585,7 +585,7 @@
   "On Efficient Top-k Empirical Variance Computation: A Once-For-All Progressive Sampling Approach": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7165643346",
-    "author": "Victor Junqiu Wei and Di Jiang and Chen Zhang",
+    "author": "Victor Junqiu Wei and Di Jiang and Chen Jason Zhang",
     "booktitle": "The VLDB Journal",
     "journal": "The VLDB Journal",
     "title": "On Efficient Top-k Empirical Variance Computation: A Once-For-All Progressive Sampling Approach",
@@ -633,7 +633,7 @@
   "Towards A Generalizable and Expressive Graph Neural Network for Graph-Level Tasks with Theoretical Guarantees": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7164001305",
-    "author": "Luyu Qiu and Yuming Xu and Haoyang Li and Chen Zhang and Alexander Zhou and Peng Cheng and Lei Chen and Qing Li",
+    "author": "Luyu Qiu and Yuming Xu and Haoyang Li and Chen Jason Zhang and Alexander Zhou and Peng Cheng and Lei Chen and Qing Li",
     "booktitle": "The VLDB Journal",
     "journal": "The VLDB Journal",
     "title": "Towards A Generalizable and Expressive Graph Neural Network for Graph-Level Tasks with Theoretical Guarantees",
@@ -909,7 +909,7 @@
   "On topology and time: efficient evaluation for temporal-clique subgraph queries": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7131633735",
-    "author": "Kaijie Zhu and Di Chen and Shichang Ding and George Fletcher and Nikolay Yakovets",
+    "author": "Kaijie Zhu and Di Chen and Shichang Ding and George H. L. Fletcher and Nikolay Yakovets",
     "booktitle": "The VLDB Journal",
     "journal": "The VLDB Journal",
     "title": "On topology and time: efficient evaluation for temporal-clique subgraph queries",
@@ -991,7 +991,7 @@
   "OmniSketch: Multi-dimensional update stream analytics with arbitrary predicates": {
     "type": "ARTICLE",
     "key": "https://openalex.org/W7119879082",
-    "author": "Wieger R. Punter and Odysseas Papapetrou and Minos Garofalakis",
+    "author": "Wieger R. Punter and Odysseas Papapetrou and Minos N. Garofalakis",
     "booktitle": "The VLDB Journal",
     "journal": "The VLDB Journal",
     "title": "OmniSketch: Multi-dimensional update stream analytics with arbitrary predicates",

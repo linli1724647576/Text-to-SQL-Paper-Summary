@@ -3251,7 +3251,7 @@
       "files": [
         {
           "path": "data/rawdata/2020/NeurIPS2020-accepted.json",
-          "sha256": "b59d16668e402f3aefccd96fe2db972d9a5c3284392db10725a7f0599283bc5c"
+          "sha256": "ca52e9fdf015bc53383e533f14b952aac95effda4b25908449e9e8f2935b3944"
         },
         {
           "path": "data/rawdata/2020/NeurIPS2020.json",

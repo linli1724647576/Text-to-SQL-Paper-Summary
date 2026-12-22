@@ -26224,7 +26224,7 @@
   "Limits to Depth Efficiencies of Self-Attention": {
     "type": "INPROCEEDINGS",
     "key": "neurips-official-2020-limits-to-depth-efficiencies-of-self-attention",
-    "author": "Yoav Levine and Noam Wies and Or Sharir and Hofit Bata and Amnon Shashua <script src=\"https://cdn.jsdelivr.net/npm/popper.js@1.16.0/d",
+    "author": "Yoav Levine and Noam Wies and Or Sharir and Hofit Bata and Amnon Shashua <scri",
     "booktitle": "NeurIPS Conference",
     "title": "Limits to Depth Efficiencies of Self-Attention",
     "year": "2020",

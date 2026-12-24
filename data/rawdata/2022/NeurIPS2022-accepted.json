@@ -39300,7 +39300,7 @@
   "ComMU: Dataset for Combinatorial Music Generation": {
     "type": "INPROCEEDINGS",
     "key": "neurips-official-2022-commu-dataset-for-combinatorial-music-generation",
-    "author": "Hyun Lee and Taehyun Kim and Hyolim Kang and Minjoo Ki and Hyeonchan Hwang and kwanho park and Sharang Han and Seon Joo Kim Datasets and Benchmarks Track <script src=\"https://code.jquery.com/jquery-3.7.1.min.js",
+    "author": "Hyun Lee and Taehyun Kim and Hyolim Kang and Minjoo Ki and Hyeonchan Hwang and kwanho park and Sharang Han and Seon Joo Kim Datasets and Benchmarks Track <script src=\"https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/boot",
     "booktitle": "NeurIPS Conference",
     "title": "ComMU: Dataset for Combinatorial Music Generation",
     "year": "2022",

@@ -3377,7 +3377,7 @@
       "files": [
         {
           "path": "data/rawdata/2023/NeurIPS2023-accepted.json",
-          "sha256": "b62f978318ec36b244580317fd48f5ca161ccaf2409aac5f2a339e1748cd6bb7"
+          "sha256": "413c92cb8bab6fa23c5ea14ef7383528fa815e51c67694c7e65debc06b7f4d56"
         },
         {
           "path": "data/rawdata/2023/NeurIPS2023.json",

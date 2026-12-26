@@ -72,7 +72,7 @@
     },
     "dblp-conference:AAAI:2024": {
       "error": "https://dblp.org/db/conf/aaai/aaai2024.xml: not well-formed (invalid token): line 1, column 8",
-      "last_attempt_at": "2026-12-19T20:04:08Z",
+      "last_attempt_at": "2026-12-26T20:40:10Z",
       "last_success_at": "",
       "rawdata_path": "data/rawdata/2024/AAAI2024.json",
       "record_count": 2865,
@@ -170,7 +170,7 @@
     },
     "dblp-conference:ACL:2024": {
       "error": "https://dblp.org/db/conf/acl/acl2024.xml: not well-formed (invalid token): line 1, column 8",
-      "last_attempt_at": "2026-12-19T20:04:10Z",
+      "last_attempt_at": "2026-12-26T20:40:12Z",
       "last_success_at": "",
       "rawdata_path": "data/rawdata/2024/ACL2024.json",
       "record_count": 865,
@@ -2102,11 +2102,11 @@
     },
     "official-accepted:ICML:2024": {
       "error": "",
-      "last_attempt_at": "2026-12-19T20:04:11Z",
-      "last_success_at": "2026-12-19T20:04:11Z",
+      "last_attempt_at": "2026-12-26T20:40:12Z",
+      "last_success_at": "2026-12-26T20:40:12Z",
       "rawdata_path": "data/rawdata/2024/ICML2024-accepted.json",
       "record_count": 2610,
-      "sha256": "93dea96302bd95bb8b82e452ba7f49b1cf7daa5abb4a357f36808a1e7b56ad9c",
+      "sha256": "98d04760163e3ca9f5345e266a0a6b444a09660beaee4dd410589117cea1d37c",
       "source": "official-accepted",
       "source_type": "official-accepted",
       "status": "complete",
@@ -2270,7 +2270,7 @@
     },
     "official-accepted:ISSTA:2024": {
       "error": "parsed only 0 entries",
-      "last_attempt_at": "2026-12-19T20:04:15Z",
+      "last_attempt_at": "2026-12-26T20:40:16Z",
       "last_success_at": "",
       "rawdata_path": "data/rawdata/2024/ISSTA2024-accepted.json",
       "record_count": 0,
@@ -2382,11 +2382,11 @@
     },
     "official-accepted:NEURIPS:2024": {
       "error": "",
-      "last_attempt_at": "2026-12-19T20:04:20Z",
-      "last_success_at": "2026-12-19T20:04:20Z",
+      "last_attempt_at": "2026-12-26T20:40:20Z",
+      "last_success_at": "2026-12-26T20:40:20Z",
       "rawdata_path": "data/rawdata/2024/NeurIPS2024-accepted.json",
       "record_count": 4461,
-      "sha256": "f30bf27d10defd3559f6077f9371e06d402d287e6bb594736e7b02b87734bc69",
+      "sha256": "2ce3af3e4f662916722b49591a10d1654b5d904758b9f539f8e8fe851c5f56e1",
       "source": "official-accepted",
       "source_type": "official-accepted",
       "status": "complete",
@@ -2521,15 +2521,15 @@
       "year": "2026"
     },
     "official-accepted:WWW:2024": {
-      "error": "parsed only 1 entries",
-      "last_attempt_at": "2026-12-19T20:04:23Z",
+      "error": "<urlopen error timed out>",
+      "last_attempt_at": "2026-12-26T20:44:29Z",
       "last_success_at": "",
       "rawdata_path": "data/rawdata/2024/WWW2024-accepted.json",
       "record_count": 0,
       "sha256": "",
       "source": "official-accepted",
       "source_type": "official-accepted",
-      "status": "empty",
+      "status": "failed",
       "track": "",
       "venue": "WWW",
       "year": "2024"
@@ -3192,63 +3192,8 @@
   },
   "version": 1,
   "year_rotation": {
-    "cursor": 4,
+    "cursor": 5,
     "history": [
-      {
-        "cursor": 6,
-        "failed": [
-          "AAAI",
-          "ACL",
-          "ICCV",
-          "IJCAI",
-          "KDD",
-          "SIGIR",
-          "SIGMOD"
-        ],
-        "finalized_at": "2026-09-26T19:37:31Z",
-        "succeeded": [
-          "NeurIPS",
-          "CVPR",
-          "ICML",
-          "VLDB",
-          "ICDE",
-          "WWW",
-          "ICSE",
-          "FSE",
-          "ASE",
-          "ISSTA",
-          "AIJ",
-          "TKDE",
-          "VLDBJ",
-          "TSE",
-          "TOSEM"
-        ],
-        "venues": [
-          "AAAI",
-          "NeurIPS",
-          "ACL",
-          "CVPR",
-          "ICCV",
-          "ICML",
-          "IJCAI",
-          "SIGMOD",
-          "VLDB",
-          "ICDE",
-          "KDD",
-          "WWW",
-          "SIGIR",
-          "ICSE",
-          "FSE",
-          "ASE",
-          "ISSTA",
-          "AIJ",
-          "TKDE",
-          "VLDBJ",
-          "TSE",
-          "TOSEM"
-        ],
-        "year": 2025
-      },
       {
         "cursor": 0,
         "failed": [
@@ -8041,15 +7986,67 @@
           "TOSEM"
         ],
         "year": 2023
+      },
+      {
+        "cursor": 5,
+        "failed": [
+          "AAAI",
+          "ACL",
+          "ISSTA",
+          "WWW"
+        ],
+        "finalized_at": "2026-12-26T20:45:22Z",
+        "succeeded": [
+          "NeurIPS",
+          "CVPR",
+          "ICML",
+          "IJCAI",
+          "SIGMOD",
+          "VLDB",
+          "ICDE",
+          "KDD",
+          "SIGIR",
+          "ICSE",
+          "FSE",
+          "ASE",
+          "AIJ",
+          "TKDE",
+          "VLDBJ",
+          "TSE",
+          "TOSEM"
+        ],
+        "venues": [
+          "AAAI",
+          "NeurIPS",
+          "ACL",
+          "CVPR",
+          "ICML",
+          "IJCAI",
+          "SIGMOD",
+          "VLDB",
+          "ICDE",
+          "KDD",
+          "WWW",
+          "SIGIR",
+          "ICSE",
+          "FSE",
+          "ASE",
+          "ISSTA",
+          "AIJ",
+          "TKDE",
+          "VLDBJ",
+          "TSE",
+          "TOSEM"
+        ],
+        "year": 2024
       }
     ],
-    "last_completed_at": "2026-12-25T21:52:23Z",
+    "last_completed_at": "2026-12-26T20:45:22Z",
     "last_selected": [
       "AAAI",
       "NeurIPS",
       "ACL",
       "CVPR",
-      "ICCV",
       "ICML",
       "IJCAI",
       "SIGMOD",
@@ -8068,6 +8065,6 @@
       "TSE",
       "TOSEM"
     ],
-    "last_selected_year": 2023
+    "last_selected_year": 2024
   }
 }

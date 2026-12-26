@@ -968,7 +968,7 @@
   "Causal Action Influence Aware Counterfactual Data Augmentation": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2024-causal-action-influence-aware-counterfactual-data-augmentation",
-    "author": "Núria Armengol Urpı́ and Marco Bagatella and Marin Vlastelica and Georg Martius and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:1709-1729",
+    "author": "Núria Armengol Urpí and Marco Bagatella and Marin Vlastelica and Georg Martius and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:1709-1729",
     "booktitle": "ICML Conference",
     "title": "Causal Action Influence Aware Counterfactual Data Augmentation",
     "year": "2024",
@@ -1206,7 +1206,7 @@
   "What is the Long-Run Distribution of Stochastic Gradient Descent? A Large Deviations Analysis": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2024-what-is-the-long-run-distribution-of-stochastic-gradient-descent-a-large-deviati",
-    "author": "Waı̈ss Azizian and Franck Iutzeler and Jerome Malick and Panayotis Mertikopoulos and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:2168-2229",
+    "author": "Waïss Azizian and Franck Iutzeler and Jerome Malick and Panayotis Mertikopoulos and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:2168-2229",
     "booktitle": "ICML Conference",
     "title": "What is the Long-Run Distribution of Stochastic Gradient Descent? A Large Deviations Analysis",
     "year": "2024",
@@ -7296,7 +7296,7 @@
   "Accelerating Heterogeneous Federated Learning with Closed-form Classifiers": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2024-accelerating-heterogeneous-federated-learning-with-closed-form-classifiers",
-    "author": "Eros Fanı̀ and Raffaello Camoriano and Barbara Caputo and Marco Ciccone and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:13029-13048",
+    "author": "Eros Fanì and Raffaello Camoriano and Barbara Caputo and Marco Ciccone and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:13029-13048",
     "booktitle": "ICML Conference",
     "title": "Accelerating Heterogeneous Federated Learning with Closed-form Classifiers",
     "year": "2024",
@@ -10670,7 +10670,7 @@
   "Efficient Mixture Learning in Black-Box Variational Inference": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2024-efficient-mixture-learning-in-black-box-variational-inference",
-    "author": "Alexandra Hotti and Oskar Kviman and Ricky Molén and Vı́ctor Elvira and Jens Lagergren and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:18972-18991",
+    "author": "Alexandra Hotti and Oskar Kviman and Ricky Molén and Víctor Elvira and Jens Lagergren and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:18972-18991",
     "booktitle": "ICML Conference",
     "title": "Efficient Mixture Learning in Black-Box Variational Inference",
     "year": "2024",
@@ -13862,7 +13862,7 @@
   "From Neurons to Neutrons: A Case Study in Interpretability": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2024-from-neurons-to-neutrons-a-case-study-in-interpretability",
-    "author": "Ouail Kitouni and Niklas Nolte and Vı́ctor Samuel Pérez-Dı́az and Sokratis Trifinopoulos and Mike Williams and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:24726-24748",
+    "author": "Ouail Kitouni and Niklas Nolte and Víctor Samuel Pérez-Díaz and Sokratis Trifinopoulos and Mike Williams and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:24726-24748",
     "booktitle": "ICML Conference",
     "title": "From Neurons to Neutrons: A Case Study in Interpretability",
     "year": "2024",
@@ -14268,7 +14268,7 @@
   "PcLast: Discovering Plannable Continuous Latent States": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2024-pclast-discovering-plannable-continuous-latent-states",
-    "author": "Anurag Koul and Shivakanth Sujit and Shaoru Chen and Ben Evans and Lili Wu and Byron Xu and Rajan Chari and Riashat Islam and Raihan Seraj and Yonathan Efroni and Lekan P Molu and Miroslav Dudı́k and John Langford and Alex Lamb and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:25475-25493",
+    "author": "Anurag Koul and Shivakanth Sujit and Shaoru Chen and Ben Evans and Lili Wu and Byron Xu and Rajan Chari and Riashat Islam and Raihan Seraj and Yonathan Efroni and Lekan P Molu and Miroslav Dudík and John Langford and Alex Lamb and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:25475-25493",
     "booktitle": "ICML Conference",
     "title": "PcLast: Discovering Plannable Continuous Latent States",
     "year": "2024",
@@ -19630,7 +19630,7 @@
   "Measures of diversity and space-filling designs for categorical data": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2024-measures-of-diversity-and-space-filling-designs-for-categorical-data",
-    "author": "Cedric Malherbe and Emilio Domı́nguez-Sánchez and Merwan Barlier and Igor Colin and Haitham Bou Ammar and Tom Diethe and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:34499-34528",
+    "author": "Cedric Malherbe and Emilio Domínguez-Sánchez and Merwan Barlier and Igor Colin and Haitham Bou Ammar and Tom Diethe and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:34499-34528",
     "booktitle": "ICML Conference",
     "title": "Measures of diversity and space-filling designs for categorical data",
     "year": "2024",
@@ -19868,7 +19868,7 @@
   "Convergence and Trade-Offs in Riemannian Gradient Descent and Riemannian Proximal Point": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2024-convergence-and-trade-offs-in-riemannian-gradient-descent-and-riemannian-proxima",
-    "author": "David Martı́nez-Rubio and Christophe Roux and Sebastian Pokutta and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:34920-34948",
+    "author": "David Martínez-Rubio and Christophe Roux and Sebastian Pokutta and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:34920-34948",
     "booktitle": "ICML Conference",
     "title": "Convergence and Trade-Offs in Riemannian Gradient Descent and Riemannian Proximal Point",
     "year": "2024",
@@ -22668,7 +22668,7 @@
   "LPGD: A General Framework for Backpropagation through Embedded Optimization Layers": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2024-lpgd-a-general-framework-for-backpropagation-through-embedded-optimization-layer",
-    "author": "Anselm Paulus and Georg Martius and Vı́t Musil and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:39989-40014",
+    "author": "Anselm Paulus and Georg Martius and Vít Musil and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:39989-40014",
     "booktitle": "ICML Conference",
     "title": "LPGD: A General Framework for Backpropagation through Embedded Optimization Layers",
     "year": "2024",
@@ -25874,7 +25874,7 @@
   "Learning from Memory: Non-Parametric Memory Augmented Self-Supervised Learning of Visual Features": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2024-learning-from-memory-non-parametric-memory-augmented-self-supervised-learning-of",
-    "author": "Thalles Silva and Helio Pedrini and Adı́n Ramı́rez Rivera and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:45451-45467",
+    "author": "Thalles Silva and Helio Pedrini and Adín Ramírez Rivera and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:45451-45467",
     "booktitle": "ICML Conference",
     "title": "Learning from Memory: Non-Parametric Memory Augmented Self-Supervised Learning of Visual Features",
     "year": "2024",
@@ -26952,7 +26952,7 @@
   "On a Combinatorial Problem Arising in Machine Teaching": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2024-on-a-combinatorial-problem-arising-in-machine-teaching",
-    "author": "Joakim Sunde and Brigt Håvardstun and Jan Kratochvı́l and Jan Arne Telle and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:47305-47313",
+    "author": "Joakim Sunde and Brigt Håvardstun and Jan Kratochvíl and Jan Arne Telle and Proceedings of the 41st International Conference on Machine Learning and PMLR 235:47305-47313",
     "booktitle": "ICML Conference",
     "title": "On a Combinatorial Problem Arising in Machine Teaching",
     "year": "2024",

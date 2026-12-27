@@ -100,7 +100,7 @@
   "Consensus Is All You Get: The Role of Attention in Transformers": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-consensus-is-all-you-get-the-role-of-attention-in-transformers",
-    "author": "Álvaro Rodrı́guez Abella and João Pedro Silvestre and Paulo Tabuada and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:174-184",
+    "author": "Álvaro Rodríguez Abella and João Pedro Silvestre and Paulo Tabuada and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:174-184",
     "booktitle": "ICML Conference",
     "title": "Consensus Is All You Get: The Role of Attention in Transformers",
     "year": "2025",
@@ -1024,7 +1024,7 @@
   "The Global Convergence Time of Stochastic Gradient Descent in Non-Convex Landscapes: Sharp Estimates via Large Deviations": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-the-global-convergence-time-of-stochastic-gradient-descent-in-non-convex-landsca",
-    "author": "Waı̈ss Azizian and Franck Iutzeler and Jerome Malick and Panayotis Mertikopoulos and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:1982-2044",
+    "author": "Waïss Azizian and Franck Iutzeler and Jerome Malick and Panayotis Mertikopoulos and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:1982-2044",
     "booktitle": "ICML Conference",
     "title": "The Global Convergence Time of Stochastic Gradient Descent in Non-Convex Landscapes: Sharp Estimates via Large Deviations",
     "year": "2025",
@@ -1542,7 +1542,7 @@
   "Feature Shift Localization Network": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-feature-shift-localization-network",
-    "author": "Mı́riam Barrabés and Daniel Mas Montserrat and Kapal Dev and Alexander G. Ioannidis and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:3003-3029",
+    "author": "Míriam Barrabés and Daniel Mas Montserrat and Kapal Dev and Alexander G. Ioannidis and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:3003-3029",
     "booktitle": "ICML Conference",
     "title": "Feature Shift Localization Network",
     "year": "2025",
@@ -2074,7 +2074,7 @@
   "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-emergent-misalignment-narrow-finetuning-can-produce-broadly-misaligned-llms",
-    "author": "Jan Betley and Daniel Chee Hian Tan and Niels Warncke and Anna Sztyber-Betley and Xuchan Bao and Martı́n Soto and Nathan Labenz and Owain Evans and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:4043-4068",
+    "author": "Jan Betley and Daniel Chee Hian Tan and Niels Warncke and Anna Sztyber-Betley and Xuchan Bao and Martín Soto and Nathan Labenz and Owain Evans and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:4043-4068",
     "booktitle": "ICML Conference",
     "title": "Emergent Misalignment: Narrow finetuning can produce broadly misaligned LLMs",
     "year": "2025",
@@ -7688,7 +7688,7 @@
   "ADDQ: Adaptive distributional double Q-learning": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-addq-adaptive-distributional-double-q-learning",
-    "author": "Leif Döring and Benedikt Wille and Maximilian Birr and Mihail Bı̂rsan and Martin Slowik and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:14344-14390",
+    "author": "Leif Döring and Benedikt Wille and Maximilian Birr and Mihail Bîrsan and Martin Slowik and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:14344-14390",
     "booktitle": "ICML Conference",
     "title": "ADDQ: Adaptive distributional double Q-learning",
     "year": "2025",
@@ -12630,7 +12630,7 @@
   "Secant Line Search for Frank-Wolfe Algorithms": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-secant-line-search-for-frank-wolfe-algorithms",
-    "author": "Deborah Hendrych and Sebastian Pokutta and Mathieu Besançon and David Martı́nez-Rubio and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:23005-23029",
+    "author": "Deborah Hendrych and Sebastian Pokutta and Mathieu Besançon and David Martínez-Rubio and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:23005-23029",
     "booktitle": "ICML Conference",
     "title": "Secant Line Search for Frank-Wolfe Algorithms",
     "year": "2025",
@@ -16312,7 +16312,7 @@
   "ViTally Consistent: Scaling Biological Representation Learning for Cell Microscopy": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-vitally-consistent-scaling-biological-representation-learning-for-cell-microscop",
-    "author": "Kian Kenyon-Dean and Zitong Jerry Wang and John Urbanik and Konstantin Donhauser and Jason Hartford and Saber Saberian and Nil Sahin and Ihab Bendidi and Safiye Celik and Juan Sebastián Rodrı́guez Vera and Marta Fay and Imran S Haque and Oren Kraus and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:29735-29752",
+    "author": "Kian Kenyon-Dean and Zitong Jerry Wang and John Urbanik and Konstantin Donhauser and Jason Hartford and Saber Saberian and Nil Sahin and Ihab Bendidi and Safiye Celik and Juan Sebastián Rodríguez Vera and Marta Fay and Imran S Haque and Oren Kraus and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:29735-29752",
     "booktitle": "ICML Conference",
     "title": "ViTally Consistent: Scaling Biological Representation Learning for Cell Microscopy",
     "year": "2025",
@@ -16648,7 +16648,7 @@
   "Improved Off-policy Reinforcement Learning in Biological Sequence Design": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-improved-off-policy-reinforcement-learning-in-biological-sequence-design",
-    "author": "Hyeonah Kim and Minsu Kim and Taeyoung Yun and Sanghyeok Choi and Emmanuel Bengio and Alex Hernández-Garcı́a and Jinkyoo Park and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:30290-30315",
+    "author": "Hyeonah Kim and Minsu Kim and Taeyoung Yun and Sanghyeok Choi and Emmanuel Bengio and Alex Hernández-García and Jinkyoo Park and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:30290-30315",
     "booktitle": "ICML Conference",
     "title": "Improved Off-policy Reinforcement Learning in Biological Sequence Design",
     "year": "2025",
@@ -20918,7 +20918,7 @@
   "Interaction-Aware Gaussian Weighting for Clustered Federated Learning": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-interaction-aware-gaussian-weighting-for-clustered-federated-learning",
-    "author": "Alessandro Licciardi and Davide Leo and Eros Fanı̀ and Barbara Caputo and Marco Ciccone and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:37642-37666",
+    "author": "Alessandro Licciardi and Davide Leo and Eros Fanì and Barbara Caputo and Marco Ciccone and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:37642-37666",
     "booktitle": "ICML Conference",
     "title": "Interaction-Aware Gaussian Weighting for Clustered Federated Learning",
     "year": "2025",
@@ -27092,7 +27092,7 @@
   "Automated Red Teaming with GOAT: the Generative Offensive Agent Tester": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-automated-red-teaming-with-goat-the-generative-offensive-agent-tester",
-    "author": "Maya Pavlova and Erik Brinkman and Krithika Iyer and Vı́tor Albiero and Joanna Bitton and Hailey Nguyen and Cristian Canton Ferrer and Ivan Evtimov and Aaron Grattafiori and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:48470-48487",
+    "author": "Maya Pavlova and Erik Brinkman and Krithika Iyer and Vítor Albiero and Joanna Bitton and Hailey Nguyen and Cristian Canton Ferrer and Ivan Evtimov and Aaron Grattafiori and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:48470-48487",
     "booktitle": "ICML Conference",
     "title": "Automated Red Teaming with GOAT: the Generative Offensive Agent Tester",
     "year": "2025",
@@ -29136,7 +29136,7 @@
   "Implicit Riemannian Optimism with Applications to Min-Max Problems": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-implicit-riemannian-optimism-with-applications-to-min-max-problems",
-    "author": "Christophe Roux and David Martı́nez-Rubio and Sebastian Pokutta and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:52139-52172",
+    "author": "Christophe Roux and David Martínez-Rubio and Sebastian Pokutta and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:52139-52172",
     "booktitle": "ICML Conference",
     "title": "Implicit Riemannian Optimism with Applications to Min-Max Problems",
     "year": "2025",
@@ -29962,7 +29962,7 @@
   "Zebra: In-Context Generative Pretraining for Solving Parametric PDEs": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-zebra-in-context-generative-pretraining-for-solving-parametric-pdes",
-    "author": "Louis Serrano and Armand Kassaı̈ Koupaı̈ and Thomas X Wang and Pierre Erbacher and Patrick Gallinari and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:53940-53988",
+    "author": "Louis Serrano and Armand Kassaï Koupaï and Thomas X Wang and Pierre Erbacher and Patrick Gallinari and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:53940-53988",
     "booktitle": "ICML Conference",
     "title": "Zebra: In-Context Generative Pretraining for Solving Parametric PDEs",
     "year": "2025",
@@ -30928,7 +30928,7 @@
   "Self-Organizing Visual Prototypes for Non-Parametric Representation Learning": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2025-self-organizing-visual-prototypes-for-non-parametric-representation-learning",
-    "author": "Thalles Silva and Helio Pedrini and Adı́n Ramı́rez Rivera and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:55614-55630",
+    "author": "Thalles Silva and Helio Pedrini and Adín Ramírez Rivera and Proceedings of the 42nd International Conference on Machine Learning and PMLR 267:55614-55630",
     "booktitle": "ICML Conference",
     "title": "Self-Organizing Visual Prototypes for Non-Parametric Representation Learning",
     "year": "2025",

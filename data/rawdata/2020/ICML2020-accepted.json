@@ -408,7 +408,7 @@
   "Fairwashing explanations with off-manifold detergent": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2020-fairwashing-explanations-with-off-manifold-detergent",
-    "author": "Christopher Anders and Plamen Pasliev and Ann-Kathrin Dombrowski and Klaus-Robert Müller and Pan Kessel and Proceedings of the 37th International Conference on Machine Learning and PMLR 119:314-323",
+    "author": "Christopher J. Anders and Plamen Pasliev and Ann-Kathrin Dombrowski and Klaus-Robert Müller and Pan Kessel and Proceedings of the 37th International Conference on Machine Learning and PMLR 119:314-323",
     "booktitle": "ICML Conference",
     "title": "Fairwashing explanations with off-manifold detergent",
     "year": "2020",
@@ -5952,7 +5952,7 @@
   "Linear Lower Bounds and Conditioning of Differentiable Games": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2020-linear-lower-bounds-and-conditioning-of-differentiable-games",
-    "author": "Adam Ibrahim and Waı̈ss Azizian and Gauthier Gidel and Ioannis Mitliagkas and Proceedings of the 37th International Conference on Machine Learning and PMLR 119:4583-4593",
+    "author": "Adam Ibrahim and Waïss Azizian and Gauthier Gidel and Ioannis Mitliagkas and Proceedings of the 37th International Conference on Machine Learning and PMLR 119:4583-4593",
     "booktitle": "ICML Conference",
     "title": "Linear Lower Bounds and Conditioning of Differentiable Games",
     "year": "2020",
@@ -9102,7 +9102,7 @@
   "An end-to-end approach for the verification problem: learning the right distance": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2020-an-end-to-end-approach-for-the-verification-problem-learning-the-right-distance",
-    "author": "Joao Monteiro and Isabela Albuquerque and Jahangir Alam and R Devon Hjelm and Tiago Falk and Proceedings of the 37th International Conference on Machine Learning and PMLR 119:7022-7033",
+    "author": "Joao Monteiro and Isabela Albuquerque and Jahangir Alam and R. Devon Hjelm and Tiago Falk and Proceedings of the 37th International Conference on Machine Learning and PMLR 119:7022-7033",
     "booktitle": "ICML Conference",
     "title": "An end-to-end approach for the verification problem: learning the right distance",
     "year": "2020",
@@ -13302,7 +13302,7 @@
   "State Space Expectation Propagation: Efficient Inference Schemes for Temporal Gaussian Processes": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2020-state-space-expectation-propagation-efficient-inference-schemes-for-temporal-gau",
-    "author": "William Wilkinson and Paul Chang and Michael Andersen and Arno Solin and Proceedings of the 37th International Conference on Machine Learning and PMLR 119:10270-10281",
+    "author": "William Wilkinson and Paul Chang and Michael Riis Andersen and Arno Solin and Proceedings of the 37th International Conference on Machine Learning and PMLR 119:10270-10281",
     "booktitle": "ICML Conference",
     "title": "State Space Expectation Propagation: Efficient Inference Schemes for Temporal Gaussian Processes",
     "year": "2020",

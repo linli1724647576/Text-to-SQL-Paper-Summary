@@ -9018,7 +9018,7 @@
   "Relative Positional Encoding for Transformers with Linear Complexity": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2021-relative-positional-encoding-for-transformers-with-linear-complexity",
-    "author": "Antoine Liutkus and Ondřej Cı́fka and Shih-Lun Wu and Umut Simsekli and Yi-Hsuan Yang and Gael Richard and Proceedings of the 38th International Conference on Machine Learning and PMLR 139:7067-7079",
+    "author": "Antoine Liutkus and Ondřej Cífka and Shih-Lun Wu and Umut Simsekli and Yi-Hsuan Yang and Gael Richard and Proceedings of the 38th International Conference on Machine Learning and PMLR 139:7067-7079",
     "booktitle": "ICML Conference",
     "title": "Relative Positional Encoding for Transformers with Linear Complexity",
     "year": "2021",
@@ -11874,7 +11874,7 @@
   "E(n) Equivariant Graph Neural Networks": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2021-e-n-equivariant-graph-neural-networks",
-    "author": "Vı́ctor Garcia Satorras and Emiel Hoogeboom and Max Welling and Proceedings of the 38th International Conference on Machine Learning and PMLR 139:9323-9332",
+    "author": "Víctor Garcia Satorras and Emiel Hoogeboom and Max Welling and Proceedings of the 38th International Conference on Machine Learning and PMLR 139:9323-9332",
     "booktitle": "ICML Conference",
     "title": "E(n) Equivariant Graph Neural Networks",
     "year": "2021",

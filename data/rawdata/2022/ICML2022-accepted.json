@@ -2354,7 +2354,7 @@
   "RieszNet and ForestRiesz: Automatic Debiased Machine Learning with Neural Nets and Random Forests": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2022-riesznet-and-forestriesz-automatic-debiased-machine-learning-with-neural-nets-an",
-    "author": "Victor Chernozhukov and Whitney Newey and Vı́ctor M Quintas-Martı́nez and Vasilis Syrgkanis and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:3901-3914",
+    "author": "Victor Chernozhukov and Whitney Newey and Víctor M Quintas-Martínez and Vasilis Syrgkanis and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:3901-3914",
     "booktitle": "ICML Conference",
     "title": "RieszNet and ForestRiesz: Automatic Debiased Machine Learning with Neural Nets and Random Forests",
     "year": "2022",
@@ -5476,7 +5476,7 @@
   "Equivariant Diffusion for Molecule Generation in 3D": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2022-equivariant-diffusion-for-molecule-generation-in-3d",
-    "author": "Emiel Hoogeboom and Vı́ctor Garcia Satorras and Clément Vignac and Max Welling and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:8867-8887",
+    "author": "Emiel Hoogeboom and Víctor Garcia Satorras and Clément Vignac and Max Welling and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:8867-8887",
     "booktitle": "ICML Conference",
     "title": "Equivariant Diffusion for Molecule Generation in 3D",
     "year": "2022",
@@ -9158,7 +9158,7 @@
   "Decision-Focused Learning: Through the Lens of Learning to Rank": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2022-decision-focused-learning-through-the-lens-of-learning-to-rank",
-    "author": "Jayanta Mandi and Vı́ctor Bucarey and Maxime Mulamba Ke Tchomba and Tias Guns and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:14935-14947",
+    "author": "Jayanta Mandi and Víctor Bucarey and Maxime Mulamba Ke Tchomba and Tias Guns and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:14935-14947",
     "booktitle": "ICML Conference",
     "title": "Decision-Focused Learning: Through the Lens of Learning to Rank",
     "year": "2022",
@@ -10348,7 +10348,7 @@
   "Multicoated Supermasks Enhance Hidden Networks": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2022-multicoated-supermasks-enhance-hidden-networks",
-    "author": "Yasuyuki Okoshi and Ángel López Garcı́a-Arias and Kazutoshi Hirose and Kota Ando and Kazushi Kawamura and Thiem Van Chu and Masato Motomura and Jaehoon Yu and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:17045-17055",
+    "author": "Yasuyuki Okoshi and Ángel López García-Arias and Kazutoshi Hirose and Kota Ando and Kazushi Kawamura and Thiem Van Chu and Masato Motomura and Jaehoon Yu and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:17045-17055",
     "booktitle": "ICML Conference",
     "title": "Multicoated Supermasks Enhance Hidden Networks",
     "year": "2022",
@@ -10922,7 +10922,7 @@
   "A Simple Guard for Learned Optimizers": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2022-a-simple-guard-for-learned-optimizers",
-    "author": "Isabeau Prémont-Schwarz and Jaroslav Vı́tků and Jan Feyereisl and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:17910-17925",
+    "author": "Isabeau Prémont-Schwarz and Jaroslav Vítků and Jan Feyereisl and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:17910-17925",
     "booktitle": "ICML Conference",
     "title": "A Simple Guard for Learned Optimizers",
     "year": "2022",
@@ -11426,7 +11426,7 @@
   "Function-space Inference with Sparse Implicit Processes": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2022-function-space-inference-with-sparse-implicit-processes",
-    "author": "Simon Rodrı́guez-Santana and Bryan Zaldivar and Daniel Hernandez-Lobato and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:18723-18740",
+    "author": "Simon Rodríguez-Santana and Bryan Zaldivar and Daniel Hernandez-Lobato and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:18723-18740",
     "booktitle": "ICML Conference",
     "title": "Function-space Inference with Sparse Implicit Processes",
     "year": "2022",
@@ -11706,7 +11706,7 @@
   "The Algebraic Path Problem for Graph Metrics": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2022-the-algebraic-path-problem-for-graph-metrics",
-    "author": "Enrique Fita Sanmartı́n and Sebastian Damrich and Fred Hamprecht and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:19178-19204",
+    "author": "Enrique Fita Sanmartín and Sebastian Damrich and Fred Hamprecht and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:19178-19204",
     "booktitle": "ICML Conference",
     "title": "The Algebraic Path Problem for Graph Metrics",
     "year": "2022",
@@ -12672,7 +12672,7 @@
   "Intriguing Properties of Input-Dependent Randomized Smoothing": {
     "type": "INPROCEEDINGS",
     "key": "icml-official-2022-intriguing-properties-of-input-dependent-randomized-smoothing",
-    "author": "Peter Súkenı́k and Aleksei Kuvshinov and Stephan Günnemann and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:20697-20743",
+    "author": "Peter Súkeník and Aleksei Kuvshinov and Stephan Günnemann and Proceedings of the 39th International Conference on Machine Learning and PMLR 162:20697-20743",
     "booktitle": "ICML Conference",
     "title": "Intriguing Properties of Input-Dependent Randomized Smoothing",
     "year": "2022",
